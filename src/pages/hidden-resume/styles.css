@@ -17,6 +17,10 @@
   box-sizing: border-box;
 }
 
+.hidden-resume-page :focus-visible {
+  outline-color: #0f172a;
+}
+
 .hidden-resume-status {
   color: var(--text-primary);
   padding: var(--space-6);
