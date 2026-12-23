@@ -8,26 +8,35 @@
     ],
     "rewrites": [
       {
-        "source": "**",
+        "source": "!/@(assets|images|data)/**",
         "destination": "/index.html"
       }
     ],
     "headers": [
       {
-        "source": "**/*.@(jpg|jpeg|gif|png|css|js|svg|ttf|woff|woff2)",
+        "source": "/assets/**",
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "max-age=31536000, public"
+            "value": "public, max-age=604800"
           }
         ]
       },
       {
-        "source": "**/*.html",
+        "source": "!/@(assets|images|data)/**",
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "no-cache, no-store, must-revalidate"
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/images/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
           }
         ]
       },
