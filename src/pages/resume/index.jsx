@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useContext, useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faMapMarkerAlt,
@@ -15,6 +15,7 @@ import { faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import './styles.css';
 import './print.css';
 import PrintButton from '../../components/PrintButton';
+import { LanguageContext } from '../../App';
 
 export default function Resume() {
   const [resumeData, setResumeData] = useState(null);
@@ -29,7 +30,7 @@ export default function Resume() {
     languages: false
   });
 
-  const language = localStorage.getItem('language') || 'pt';
+  const { language } = useContext(LanguageContext);
 
   useEffect(() => {
     const loadResumeData = async () => {

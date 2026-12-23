@@ -1,10 +1,11 @@
-import React, { useEffect, useState } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
+import { LanguageContext } from '../../App';
 import './styles.css';
 
 export default function HiddenResume() {
   const [resumeData, setResumeData] = useState(null);
   const [error, setError] = useState(null);
-  const language = localStorage.getItem('language') || 'pt';
+  const { language } = useContext(LanguageContext);
 
   useEffect(() => {
     const loadResumeData = async () => {

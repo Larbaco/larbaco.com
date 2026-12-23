@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, createContext } from "react";
+import React, { useState, useEffect, useRef, useCallback, createContext } from "react";
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 
 import Footer from "./components/layout/Footer";
@@ -8,8 +8,11 @@ import Projects from "./pages/projects";
 import Contact from "./pages/contact";
 import Resume from "./pages/resume";
 import HiddenResume from "./pages/hidden-resume";
+import NotFound from "./pages/not-found";
 import NavLink from "./components/NavLink";
 import PageMeta from "./components/PageMeta";
+import RouteReset from "./components/RouteReset";
+import { readLanguage, saveLanguage } from "./config/language";
 import logo from './assets/images/logo.png';
 import "./global.css";
 import usFlag from "./assets/images/us.png";
@@ -21,8 +24,7 @@ export const LanguageContext = createContext();
 
 export const APP_CONFIG = {
   meta: {
-    siteName: "Thiago Cabral",
-    defaultLanguage: "pt"
+    siteName: "Thiago Cabral"
   },
   translations: {
     en: {
@@ -35,6 +37,7 @@ export const APP_CONFIG = {
           "/resume": "Resume | Thiago Cabral",
           "/hidden-resume": "Resume - Thiago Oliveira Cabral"
         },
+        notFoundTitle: "Page not found | Thiago Cabral",
         description: "DevOps and platform engineer with about 3 years in DevOps and 8 in IT: Kubernetes, Terraform, AWS, Huawei Cloud, GitOps and CI/CD."
       },
       menu: {
@@ -53,6 +56,11 @@ export const APP_CONFIG = {
         printFormat: "View Print Format"
       },
       content: {
+        notFound: {
+          title: "Page not found",
+          text: "This address does not exist or has changed.",
+          link: "Go to the home page"
+        },
         home: {
           quote: "Life is fluid and fleeting, we must do our best in everything we do.",
           name: "Thiago Cabral",
@@ -162,6 +170,7 @@ export const APP_CONFIG = {
           "/resume": "Currículo | Thiago Cabral",
           "/hidden-resume": "Currículo - Thiago Oliveira Cabral"
         },
+        notFoundTitle: "Página não encontrada | Thiago Cabral",
         description: "Engenheiro DevOps e de plataforma com cerca de 3 anos em DevOps e 8 em TI: Kubernetes, Terraform, AWS, Huawei Cloud, GitOps e CI/CD."
       },
       menu: {
@@ -180,6 +189,11 @@ export const APP_CONFIG = {
         printFormat: "Ver formato de impressão"
       },
       content: {
+        notFound: {
+          title: "Página não encontrada",
+          text: "Este endereço não existe ou mudou.",
+          link: "Ir para o início"
+        },
         home: {
           quote: "A vida é fluida e passageira, devemos dar o nosso melhor em tudo que fazemos.",
           name: "Thiago Cabral",
@@ -283,11 +297,10 @@ export const APP_CONFIG = {
 };
 
 function App() {
-  const [language, setLanguage] = useState(() => {
-    return localStorage.getItem('language') || APP_CONFIG.meta.defaultLanguage;
-  });
+  const [language, setLanguage] = useState(readLanguage);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuToggleRef = useRef(null);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
 
   useEffect(() => {
     document.documentElement.lang = language;
@@ -308,13 +321,14 @@ function App() {
 
   const handleLanguageChange = (lang) => {
     setLanguage(lang);
-    localStorage.setItem('language', lang);
+    saveLanguage(lang);
   };
 
   return (
     <LanguageContext.Provider value={{ language, translations: APP_CONFIG.translations }}>
       <Router>
         <PageMeta />
+        <RouteReset onChange={closeMenu} />
         <Routes>
           <Route path="/hidden-resume" element={<HiddenResume />} />
           <Route path="/*" element={
@@ -397,6 +411,7 @@ function App() {
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/resume" element={<Resume />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </div>
           <Footer />

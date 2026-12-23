@@ -198,6 +198,19 @@
   line-height: 1.5;
 }
 
+.not-found h1 {
+  font-size: var(--type-3xl);
+  line-height: 1.2;
+}
+
+@media (max-width: 360px) {
+  /* keeps the 2x2 focus grid inside its cards */
+  .home-page {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
 @media (max-width: 900px) {
   .home-shell,
   .home-meta {

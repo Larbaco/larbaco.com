@@ -1,13 +1,19 @@
-import React, { useContext, useState } from "react";
+import React, { useContext, useEffect, useRef, useState } from "react";
 import { LanguageContext } from "../../App";
 import "./styles.css";
 
-// navigator.clipboard only exists on HTTPS or localhost
+// navigator.clipboard only exists on HTTPS or localhost, and the browser may refuse it
 async function copyText(text) {
-  if (navigator.clipboard) {
+  try {
     await navigator.clipboard.writeText(text);
     return true;
+  } catch {
+    return copyWithSelection(text);
   }
+}
+
+function copyWithSelection(text) {
+  const focused = document.activeElement;
   const field = document.createElement("textarea");
   field.value = text;
   field.className = "contact-copy-field";
@@ -15,26 +21,36 @@ async function copyText(text) {
   field.select();
   const copied = document.execCommand("copy");
   field.remove();
+  focused?.focus();
   return copied;
 }
 
 export default function Contact() {
   const { language, translations } = useContext(LanguageContext);
   const content = translations[language].content.contact;
-  const [copiedHref, setCopiedHref] = useState(null);
+  const [copyResult, setCopyResult] = useState({ href: null, copied: false });
+  const timerRef = useRef(null);
   const primaryItems = content.items.filter((item) => item.copyValue);
   const secondaryItems = content.items.filter((item) => !item.copyValue);
 
   const copyLabel = language === "pt" ? "Copiar" : "Copy";
   const copiedLabel = language === "pt" ? "Copiado" : "Copied";
+  const failedLabel = language === "pt" ? "Não copiou" : "Not copied";
+
+  useEffect(() => () => window.clearTimeout(timerRef.current), []);
+
+  const getLabel = (item) => {
+    if (copyResult.href !== item.href) return copyLabel;
+    return copyResult.copied ? copiedLabel : failedLabel;
+  };
 
   const handleCopy = async (item) => {
     if (!item.copyValue) return;
 
-    const copied = await copyText(item.copyValue).catch(() => false);
-    if (!copied) return;
-    setCopiedHref(item.href);
-    window.setTimeout(() => setCopiedHref(null), 1800);
+    const copied = await copyText(item.copyValue);
+    window.clearTimeout(timerRef.current);
+    setCopyResult({ href: item.href, copied });
+    timerRef.current = window.setTimeout(() => setCopyResult({ href: null, copied: false }), 1800);
   };
 
   return (
@@ -57,8 +73,8 @@ export default function Contact() {
                   <h2>{item.label}</h2>
                   <a href={item.href}>{item.value}</a>
                 </div>
-                <button type="button" onClick={() => handleCopy(item)} aria-label={`${copiedHref === item.href ? copiedLabel : copyLabel}: ${item.label}`}>
-                  {copiedHref === item.href ? copiedLabel : copyLabel}
+                <button type="button" onClick={() => handleCopy(item)} aria-label={`${getLabel(item)}: ${item.label}`}>
+                  {getLabel(item)}
                 </button>
               </article>
             ))}

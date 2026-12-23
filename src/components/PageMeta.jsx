@@ -9,14 +9,16 @@ const NOINDEX_PATHS = ['/hidden-resume'];
 export default function PageMeta() {
   const { pathname } = useLocation();
   const { language, translations } = useContext(LanguageContext);
-  const { titles, description } = translations[language].meta;
-  const path = pathname.replace(/\/+$/, '') || '/';
+  const { titles, notFoundTitle, description } = translations[language].meta;
+  // The router ignores case and a final slash, so the lookup does too.
+  const path = pathname.toLowerCase().replace(/\/+$/, '') || '/';
+  const isKnown = path in titles;
 
   return (
     <Helmet>
-      <title>{titles[path] || titles['/']}</title>
+      <title>{isKnown ? titles[path] : notFoundTitle}</title>
       <meta name="description" content={description} />
-      {NOINDEX_PATHS.includes(path) && <meta name="robots" content="noindex" />}
+      {(!isKnown || NOINDEX_PATHS.includes(path)) && <meta name="robots" content="noindex" />}
     </Helmet>
   );
 }
