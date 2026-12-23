@@ -358,6 +358,7 @@
 .resume .item-description {
   color: var(--text-secondary);
   font-size: var(--type-sm);
+  overflow-wrap: anywhere;
 }
 
 .resume .item-description p {
