@@ -128,12 +128,12 @@ Scope: fixes only. Design improvements (all-caps labels, accent color, card layo
 
 **Status:** applied on this branch and approved by Thiago: 1 (mobile menu), 2 (footer translation), 4 (print button padding), 5 (print button label), 6 (document language), 12 (control border token on four components) and 13 (flag hit area). Section numbering follows option (a), the menu order. The sub-labels in Sobre became `03.1` and `03.2` so they do not clash with the page number `03`. Not applied: 3 (fixed footer covering content), 7 (meta description), 8 (per-page titles), 9 (`<h1>` on Projetos, Sobre and Contato), 10 (heading clipping) and 11 (focus and reduced motion).
 
-**Update, December 2026:** the items that were pending are applied, one commit each, and wait for Thiago's review.
+**Update, December 2026:** the items that were pending are applied, one commit each, and approved by Thiago.
 
 | Item | State |
 |---|---|
-| 1. Mobile menu | Completed: Escape now closes the menu. The brand no longer touches the edge of the bar and the current page is marked. Navbar change, needs approval. |
-| 3. Fixed footer | Applied: the footer is part of the page flow. Footer change, needs approval. |
+| 1. Mobile menu | Completed: Escape now closes the menu. The brand no longer touches the edge of the bar and the current page is marked. |
+| 3. Fixed footer | Applied: the footer is part of the page flow. |
 | 7. Meta description | Applied, in both languages. |
 | 8. Page titles | Applied, one per route and language. |
 | 9. `<h1>` | Applied on Projects, About and Contact. |
@@ -178,4 +178,4 @@ Any copy change must update all three places: `APP_CONFIG.translations` in `src/
 
 ## Next step
 
-Thiago to review the December 2026 update and approve or reject the navbar and footer commits.
+Open ideas from the December 2026 review: a visible mark on the active language, the floating print buttons on small screens, and larger buttons on Projects and About.

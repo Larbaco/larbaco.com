@@ -144,7 +144,7 @@
     },
     {
       "name": "larbaco.com",
-      "description": "Este site, feito em React e Vite: currículo e projetos em português e inglês a partir de arquivos JSON, currículo para impressão, hospedagem no Firebase Hosting e política de segurança de conteúdo (CSP).",
+      "description": "Este site, feito em React e Vite: currículo e projetos em português e inglês a partir de arquivos JSON, currículo para impressão, Firebase Hosting e política de segurança de conteúdo (CSP).",
       "url": "https://github.com/Larbaco/larbaco.com"
     },
     {

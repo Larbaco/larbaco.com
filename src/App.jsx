@@ -66,7 +66,7 @@ export const APP_CONFIG = {
           quote: "Life is fluid and fleeting, we must do our best in everything we do.",
           name: "Thiago Cabral",
           role: "DevOps and Platform Engineer",
-          summary: "About 3 years in DevOps and 8 in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD (development and staging), operated production workloads on AWS EKS and built CI/CD pipelines for federal agencies.",
+          summary: "About 3 years in DevOps and 8 in IT. I built a Kubernetes platform on Huawei Cloud (development and staging) with Terraform and Argo CD, operated production workloads on AWS EKS and built CI/CD pipelines for federal agencies.",
           ctas: [
             { label: "Resume", href: "/resume", variant: "primary" },
             { label: "Projects", href: "/projects", variant: "secondary" },
@@ -200,7 +200,7 @@ export const APP_CONFIG = {
           quote: "A vida é fluida e passageira, devemos dar o nosso melhor em tudo que fazemos.",
           name: "Thiago Cabral",
           role: "Engenheiro DevOps e de Plataforma",
-          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD (desenvolvimento e homologação), operei cargas de trabalho em produção no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
+          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud (desenvolvimento e homologação) com Terraform e Argo CD, operei cargas de trabalho em produção no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
           ctas: [
             { label: "Currículo", href: "/resume", variant: "primary" },
             { label: "Projetos", href: "/projects", variant: "secondary" },
