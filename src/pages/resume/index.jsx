@@ -50,14 +50,6 @@ export default function Resume() {
     setCollapsedSections(prev => ({ ...prev, [section]: !prev[section] }));
   };
 
-  // Accessibility: Allow toggling with Enter key
-  const handleKeyDown = (e, section) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      toggleSection(section);
-    }
-  };
-
   const sectionTitles = {
     summary: language === 'pt' ? 'Resumo Profissional' : 'Professional Summary',
     experience: language === 'pt' ? 'Experiência Profissional' : 'Professional Experience',
@@ -79,19 +71,17 @@ export default function Resume() {
     skills: language === 'pt' ? 'Habilidades técnicas' : 'Technical skills',
     certifications: language === 'pt' ? 'Certificações' : 'Certifications',
     projects: language === 'pt' ? 'Projetos' : 'Projects',
-    open: language === 'pt' ? 'Abrir' : 'Open',
+    open: language === 'pt' ? 'Expandir' : 'Expand',
     collapse: language === 'pt' ? 'Recolher' : 'Collapse',
     error: language === 'pt' ? 'Erro' : 'Error',
-    loading: language === 'pt' ? 'Carregando...' : 'Loading...'
+    loading: language === 'pt' ? 'Carregando...' : 'Loading...',
+    code: language === 'pt' ? 'Código' : 'Code'
   };
 
   // The visible label of the toggle comes from data-toggle, through styles.css
   const headerProps = (section) => ({
     onClick: () => toggleSection(section),
-    onKeyDown: (e) => handleKeyDown(e, section),
     className: `section-header ${collapsedSections[section] ? 'collapsed' : ''}`,
-    role: 'button',
-    tabIndex: 0,
     'aria-expanded': !collapsedSections[section],
     'data-toggle': collapsedSections[section] ? resumeCopy.open : resumeCopy.collapse
   });
@@ -133,7 +123,7 @@ export default function Resume() {
                 <p key={index}>
                   <FontAwesomeIcon icon={item.icon} className="contact-icon" />
                   {item.url ? (
-                    <a href={item.url} target="_blank" rel="noopener noreferrer">{item.text}</a>
+                    <a href={item.url} {...(item.url.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{item.text}</a>
                   ) : (
                     <span>{item.text}</span>
                   )}
@@ -165,9 +155,11 @@ export default function Resume() {
 
         {/* 1. Summary */}
         <section className="section">
-          <h2 {...headerProps('summary')}>
-            <span className="section-index">{getSectionNumber('summary')}</span>
-            <span>{sectionTitles.summary}</span>
+          <h2 className="section-heading-row">
+            <button type="button" {...headerProps('summary')}>
+              <span className="section-index">{getSectionNumber('summary')}</span>
+              <span>{sectionTitles.summary}</span>
+            </button>
           </h2>
           <div className={`content ${collapsedSections.summary ? 'collapsed' : ''}`} aria-hidden={collapsedSections.summary}>
             <div><p>{resumeData.professional_summary}</p></div>
@@ -176,9 +168,11 @@ export default function Resume() {
 
         {/* 2. Experience */}
         <section className="section">
-          <h2 {...headerProps('experience')}>
-            <span className="section-index">{getSectionNumber('experience')}</span>
-            <span>{sectionTitles.experience}</span>
+          <h2 className="section-heading-row">
+            <button type="button" {...headerProps('experience')}>
+              <span className="section-index">{getSectionNumber('experience')}</span>
+              <span>{sectionTitles.experience}</span>
+            </button>
           </h2>
           <div className={`content ${collapsedSections.experience ? 'collapsed' : ''}`} aria-hidden={collapsedSections.experience}>
             <div>
@@ -204,9 +198,11 @@ export default function Resume() {
         {/* 3. Skills */}
         {resumeData.technical_skills && (
           <section className="section">
-            <h2 {...headerProps('skills')}>
-              <span className="section-index">{getSectionNumber('skills')}</span>
-              <span>{sectionTitles.skills}</span>
+            <h2 className="section-heading-row">
+              <button type="button" {...headerProps('skills')}>
+                <span className="section-index">{getSectionNumber('skills')}</span>
+                <span>{sectionTitles.skills}</span>
+              </button>
             </h2>
             <div className={`content ${collapsedSections.skills ? 'collapsed' : ''}`} aria-hidden={collapsedSections.skills}>
               <div>
@@ -234,9 +230,11 @@ export default function Resume() {
 
         {/* 4. Education */}
         <section className="section">
-          <h2 {...headerProps('education')}>
-            <span className="section-index">{getSectionNumber('education')}</span>
-            <span>{sectionTitles.education}</span>
+          <h2 className="section-heading-row">
+            <button type="button" {...headerProps('education')}>
+              <span className="section-index">{getSectionNumber('education')}</span>
+              <span>{sectionTitles.education}</span>
+            </button>
           </h2>
           <div className={`content ${collapsedSections.education ? 'collapsed' : ''}`} aria-hidden={collapsedSections.education}>
             <div>
@@ -254,9 +252,11 @@ export default function Resume() {
         {/* 5. Certifications */}
         {resumeData.certifications && (
           <section className="section">
-            <h2 {...headerProps('certifications')}>
-              <span className="section-index">{getSectionNumber('certifications')}</span>
-              <span>{sectionTitles.certifications}</span>
+            <h2 className="section-heading-row">
+              <button type="button" {...headerProps('certifications')}>
+                <span className="section-index">{getSectionNumber('certifications')}</span>
+                <span>{sectionTitles.certifications}</span>
+              </button>
             </h2>
             <div className={`content ${collapsedSections.certifications ? 'collapsed' : ''}`} aria-hidden={collapsedSections.certifications}>
               <div>
@@ -276,9 +276,11 @@ export default function Resume() {
         {/* 6. Projects */}
         {resumeData.projects && (
           <section className="section">
-            <h2 {...headerProps('projects')}>
-              <span className="section-index">{getSectionNumber('projects')}</span>
-              <span>{sectionTitles.projects}</span>
+            <h2 className="section-heading-row">
+              <button type="button" {...headerProps('projects')}>
+                <span className="section-index">{getSectionNumber('projects')}</span>
+                <span>{sectionTitles.projects}</span>
+              </button>
             </h2>
             <div className={`content ${collapsedSections.projects ? 'collapsed' : ''}`} aria-hidden={collapsedSections.projects}>
               <div>
@@ -286,6 +288,11 @@ export default function Resume() {
                   <div key={index} className="project-item">
                     <h3 className="item-title"><FontAwesomeIcon icon={faCode} /> {project.name}</h3>
                     {project.description && <p className="item-description">{project.description}</p>}
+                    {project.url && (
+                      <p className="item-description">
+                        {resumeCopy.code}: <a href={project.url} target="_blank" rel="noopener noreferrer">{project.url}</a>
+                      </p>
+                    )}
                     {project.technologies && (
                       <div className="project-technologies">
                         <strong>{language === 'pt' ? 'Tecnologias:' : 'Technologies:'}</strong> {project.technologies}
@@ -301,9 +308,11 @@ export default function Resume() {
         {/* 7. Languages */}
         {resumeData.languages && (
           <section className="section">
-            <h2 {...headerProps('languages')}>
-              <span className="section-index">{getSectionNumber('languages')}</span>
-              <span>{sectionTitles.languages}</span>
+            <h2 className="section-heading-row">
+              <button type="button" {...headerProps('languages')}>
+                <span className="section-index">{getSectionNumber('languages')}</span>
+                <span>{sectionTitles.languages}</span>
+              </button>
             </h2>
             <div className={`content ${collapsedSections.languages ? 'collapsed' : ''}`} aria-hidden={collapsedSections.languages}>
               <div>

@@ -10,7 +10,7 @@ const readData = (language) => JSON.parse(fs.readFileSync(`public/data/${languag
 const resume = { pt: readData('pt'), en: readData('en') };
 
 // Same keys, same list sizes and the same values for what is not translated.
-const LANGUAGE_NEUTRAL_KEYS = ['dates', 'period', 'href', 'copyValue', 'email', 'phone', 'website', 'linkedin', 'demoUrl', 'codeUrl', 'id', 'variant'];
+const LANGUAGE_NEUTRAL_KEYS = ['dates', 'period', 'href', 'copyValue', 'email', 'phone', 'website', 'linkedin', 'demoUrl', 'codeUrl', 'url', 'id', 'variant'];
 
 const shape = (value, key) => {
   if (Array.isArray(value)) return value.map((item) => shape(item));

@@ -47,7 +47,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="about-sections" aria-label={language === "pt" ? "Resumo profissional" : "Professional overview"}>
+      <section className="about-sections" aria-label={content.workflowTitle}>
         <div className="section-heading">
           <p>03.2 / {content.workflowTitle}</p>
         </div>

@@ -10,11 +10,11 @@
       "linkedin": "https://www.linkedin.com/in/thiagoocabral/"
     }
   },
-  "professional_summary": "Engenheiro DevOps e de plataforma com cerca de 3 anos em DevOps e 8 anos em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD, operei cargas no AWS EKS, inclusive em produção, e apliquei o protótipo de uma plataforma AWX na AWS com Terraform e Terragrunt. Criei pipelines de CI/CD em GitLab CI e Azure DevOps, montei observabilidade com Prometheus, Grafana e Loki e sustentei aplicações críticas em Linux com processos ITIL. Atuei em projetos do Banco Central do Brasil, da Agência Nacional de Mineração (ANM) e do Ministério do Trabalho e Emprego (MTE).",
+  "professional_summary": "Engenheiro DevOps e de plataforma com cerca de 3 anos em DevOps e 8 anos em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD, operei cargas de trabalho no AWS EKS, inclusive em produção, e apliquei o protótipo de uma plataforma AWX na AWS com Terraform e Terragrunt. Criei pipelines de CI/CD no GitLab CI e no Azure DevOps, montei observabilidade com Prometheus, Grafana e Loki e sustentei aplicações críticas em Linux com processos ITIL. Atuei em projetos do Banco Central do Brasil, da Agência Nacional de Mineração (ANM) e do Ministério do Trabalho e Emprego (MTE).",
   "technical_skills": [
     {
       "name": "Kubernetes",
-      "description": "AWS EKS, RKE2/Rancher, Huawei CCE e OpenShift; Helm, Traefik, Vault com External Secrets e RBAC."
+      "description": "AWS EKS, RKE2/Rancher, Huawei CCE e OpenShift; Helm, Traefik, RBAC e Vault com External Secrets."
     },
     {
       "name": "Infraestrutura como código",
@@ -26,11 +26,11 @@
     },
     {
       "name": "Nuvem",
-      "description": "AWS: operação de cargas no EKS, imagens no ECR e um protótipo aplicado com Terraform (VPC, EKS, IAM, KMS, RDS e SQS). Huawei Cloud: VPC, CCE, ELB, NAT e OBS."
+      "description": "AWS: operação de cargas de trabalho no EKS, imagens no ECR e um protótipo aplicado com Terraform (VPC, EKS, IAM, KMS, RDS e SQS). Huawei Cloud: VPC, CCE, ELB, NAT e OBS."
     },
     {
       "name": "Observabilidade",
-      "description": "Prometheus, Grafana, Loki, fluent-bit e Zabbix."
+      "description": "Prometheus, Grafana, Loki, Fluent Bit e Zabbix."
     },
     {
       "name": "Linux e redes",
@@ -42,7 +42,7 @@
     },
     {
       "name": "ITSM e processos",
-      "description": "OpenText/Micro Focus Service Manager, ITIL v4, gestão de mudanças, runbooks e documentação técnica."
+      "description": "Micro Focus/OpenText Service Manager, ITIL v4, gestão de mudanças, runbooks e documentação técnica."
     },
     {
       "name": "IA aplicada",
@@ -57,9 +57,9 @@
       "description": [
         "Projetei e construí do zero, com Terraform, uma plataforma Kubernetes na Huawei Cloud, com módulo próprio de cluster, redes separadas por ambiente e estado remoto. Desenvolvimento e homologação ficaram no ar, validados com uma aplicação de exemplo; a produção não havia começado.",
         "Implantei os serviços da plataforma: Traefik, Vault com External Secrets, GitLab com registry e runners, e Argo CD em um cluster central que gerenciava desenvolvimento e homologação.",
-        "Operei cargas no AWS EKS (desenvolvimento, homologação e produção) com Argo CD, promovendo valores Helm por ambiente, e criei pipelines GitLab CI com publicação de imagens no Amazon ECR.",
+        "Operei cargas de trabalho no AWS EKS (desenvolvimento, homologação e produção) com Argo CD, promovendo valores Helm por ambiente, e criei pipelines no GitLab CI com publicação de imagens no Amazon ECR.",
         "Entreguei serviços por GitOps em clusters RKE2 on-premises e apoiei a migração de uma aplicação do EKS para RKE2, em homologação.",
-        "Montei a observabilidade da nova plataforma com Prometheus, Grafana, Loki e fluent-bit, e atuei na operação do Zabbix, com alertas por severidade.",
+        "Montei a observabilidade da nova plataforma com Prometheus, Grafana, Loki e Fluent Bit, e atuei na operação do Zabbix, com alertas por severidade.",
         "Configurei NGINX como proxy reverso para várias aplicações e sustentei aplicações críticas em Linux, com análise de logs, diagnóstico e tratamento de incidentes em níveis 2 e 3."
       ]
     },
@@ -69,7 +69,7 @@
       "company": "Provedor global de serviços de TI, cliente do setor automotivo (remoto, em paralelo)",
       "description": [
         "Escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX em Terraform e Terragrunt: 12 módulos, com EKS privado, VPC sem saída para a internet, RDS PostgreSQL, ECR, KMS, SQS e um papel IAM por componente.",
-        "Apliquei o protótipo na AWS em dezembro de 2026, com o AWX rodando no cluster, e corrigi falhas da primeira aplicação, em acesso ao EKS, add-ons e RDS. O ambiente de produção ficou codificado e não foi aplicado.",
+        "Apliquei o protótipo na AWS em dezembro de 2026, com o AWX rodando no cluster, e corrigi falhas do primeiro apply, em acesso ao EKS, add-ons e RDS. O ambiente de produção ficou codificado e não foi aplicado.",
         "Projetei um fluxo de remediação assistida por IA, ainda não implantado: alertas de monitoramento chegam a um agente no Amazon Bedrock, que propõe playbooks autorizados do AWX e pede aprovação para ações de risco."
       ]
     },
@@ -90,7 +90,7 @@
       "description": [
         "Customizei o Micro Focus/OpenText Service Manager em JavaScript e RAD e o integrei a outros sistemas por APIs REST.",
         "Automatizei rotinas de TI com PowerShell e escrevi testes de integração em Python com Selenium e Beautiful Soup.",
-        "Trabalhei com processos ITIL v4 de incidente, problema e mudança, com SQL Server e suporte aos usuários da plataforma."
+        "Trabalhei nos processos ITIL v4 de incidente, problema e mudança, usei SQL Server e dei suporte aos usuários da plataforma."
       ]
     },
     {
@@ -115,7 +115,7 @@
       "dates": "2012-09 - 2015-08",
       "company": "UFMT",
       "description": [
-        "Fui tutor de Python na graduação por três anos, com apoio em lógica de programação, depuração e algoritmos, e escrevi exercícios de laboratório."
+        "Fui tutor de Python na graduação por três anos: ajudei em lógica de programação, depuração e algoritmos e escrevi exercícios de laboratório."
       ]
     }
   ],
@@ -125,7 +125,7 @@
       "institution": "Anhanguera"
     },
     {
-      "degree": "Ciência da Computação (cursado parcialmente)",
+      "degree": "Ciência da Computação (cursada parcialmente)",
       "institution": "Universidade Federal de Mato Grosso (UFMT)"
     }
   ],
@@ -139,23 +139,28 @@
   "projects": [
     {
       "name": "dw3-switch",
-      "description": "Port nativo e não oficial de Digimon World 3 (PS1) para Nintendo Switch e PC, sem emulador: o código C da decompilação pública do jogo é compilado para as duas plataformas. Com agentes de IA (Claude Code, Cursor e Codex), fiz a camada de plataforma do Switch, as ferramentas em Python e a CI que compila, testa e publica cada versão. Está em beta público e não inclui arquivos do jogo. Código: https://github.com/Larbaco/dw3-switch"
+      "description": "Port nativo e não oficial de Digimon World 3 (PS1) para Nintendo Switch e PC, sem emulador: o código C da decompilação pública do jogo é compilado para as duas plataformas. Com agentes de IA (Claude Code, Cursor e Codex), fiz a camada de plataforma do Switch, as ferramentas em Python e a CI que compila, testa e publica cada versão. Está em beta público e não inclui arquivos do jogo.",
+      "url": "https://github.com/Larbaco/dw3-switch"
     },
     {
       "name": "larbaco.com",
-      "description": "Este site, feito em React e Vite: currículo e projetos em português e inglês a partir de arquivos JSON, versão do currículo para impressão e publicação no Firebase Hosting com política de segurança de conteúdo (CSP). Código: https://github.com/Larbaco/larbaco.com"
+      "description": "Este site, feito em React e Vite: currículo e projetos em português e inglês a partir de arquivos JSON, currículo para impressão, hospedagem no Firebase Hosting e política de segurança de conteúdo (CSP).",
+      "url": "https://github.com/Larbaco/larbaco.com"
     },
     {
       "name": "Editor de currículo",
-      "description": "Editor de currículo auto-hospedado, em português e inglês, com API REST em Node.js e Express, frontend em JavaScript sem framework e dados em arquivos JSON. Código: https://github.com/Larbaco/resume-editor"
+      "description": "Editor de currículo auto-hospedado, em português e inglês, com API REST em Node.js e Express, frontend em JavaScript sem framework e dados em arquivos JSON.",
+      "url": "https://github.com/Larbaco/resume-editor"
     },
     {
       "name": "Zelda-NeAI",
-      "description": "Recriação do mapa de The Legend of Zelda (NES) em Python com a biblioteca Arcade: mapa em tiles, colisão e transição entre salas. O controle por agentes treinados com NEAT (neuroevolução) está planejado e ainda não foi implementado. Código: https://github.com/Larbaco/Zelda-NeAI"
+      "description": "Recriação do mapa de The Legend of Zelda (NES) em Python com a biblioteca Arcade: mapa em tiles, colisão e transição entre salas. O controle por agentes treinados com NEAT (neuroevolução) está planejado e ainda não foi implementado.",
+      "url": "https://github.com/Larbaco/Zelda-NeAI"
     },
     {
       "name": "MatrizEsparsa",
-      "description": "Trabalho de Estrutura de Dados II na UFMT, feito em dupla: matrizes esparsas em C com listas encadeadas (soma, multiplicação, inserção, remoção e busca), interface de linha de comando e scripts Python que geram as entradas. Código: https://github.com/Larbaco/MatrizEsparsa"
+      "description": "Trabalho de Estrutura de Dados II na UFMT, feito em dupla: matrizes esparsas em C com listas encadeadas (soma, multiplicação, inserção, remoção e busca), interface de linha de comando e scripts Python que geram as entradas.",
+      "url": "https://github.com/Larbaco/MatrizEsparsa"
     }
   ],
   "languages": [

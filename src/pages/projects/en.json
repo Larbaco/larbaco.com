@@ -13,7 +13,7 @@
           "Push: builds for PC and Switch and tests the tooling",
           "Tag: assembles the release package",
           "Guard: refuses game disc images in the package",
-          "Publishes the release on GitHub"
+          "Release: publishes the version on GitHub"
         ],
         "stack": "C · Python · CMake · Docker"
       }
@@ -22,7 +22,7 @@
       "id": 2,
       "title": "larbaco.com",
       "kind": "Website / React",
-      "description": "This website, built with React and Vite: resume and projects in Portuguese and English from JSON files, a print version of the resume, and hosting on Firebase with a Content Security Policy (CSP).",
+      "description": "This website, built with React and Vite: resume and projects in Portuguese and English from JSON files, a printable resume, Firebase Hosting and a Content Security Policy (CSP).",
       "demoUrl": "https://larbaco.com",
       "codeUrl": "https://github.com/Larbaco/larbaco.com"
     },

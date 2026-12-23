@@ -124,9 +124,13 @@
 
 .contact-card a {
   color: var(--accent-blue);
+  /* larger touch area without moving the text */
+  display: inline-block;
   font-size: var(--type-sm);
   font-weight: 600;
+  margin: calc(-1 * var(--space-2)) 0;
   overflow-wrap: anywhere;
+  padding: var(--space-2) 0;
   text-decoration: none;
 }
 

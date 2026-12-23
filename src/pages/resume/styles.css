@@ -198,8 +198,16 @@
   border-color: rgba(88, 166, 255, 0.55);
 }
 
+.resume .section-heading-row {
+  margin: 0;
+}
+
 .resume .section-header {
   align-items: center;
+  background: none;
+  border: 0;
+  text-align: left;
+  width: 100%;
   color: var(--text-primary);
   cursor: pointer;
   display: grid;
@@ -359,6 +367,10 @@
   color: var(--text-secondary);
   font-size: var(--type-sm);
   overflow-wrap: anywhere;
+}
+
+.resume .item-description a {
+  color: var(--accent-blue);
 }
 
 .resume .item-description p {

@@ -70,7 +70,8 @@
   text-align: right;
 }
 
-.resume-contact a {
+.resume-contact a,
+.compact-entry a {
   color: #0369a1;
   text-decoration: none;
 }

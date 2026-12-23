@@ -203,7 +203,7 @@
   line-height: 1.2;
 }
 
-@media (max-width: 360px) {
+@media (max-width: 389px) {
   /* keeps the 2x2 focus grid inside its cards */
   .home-page {
     padding-left: 0;

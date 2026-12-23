@@ -14,7 +14,7 @@
   "technical_skills": [
     {
       "name": "Kubernetes",
-      "description": "AWS EKS, RKE2/Rancher, Huawei CCE and OpenShift; Helm, Traefik, Vault with External Secrets, and RBAC."
+      "description": "AWS EKS, RKE2/Rancher, Huawei CCE and OpenShift; Helm, Traefik, RBAC, and Vault with External Secrets."
     },
     {
       "name": "Infrastructure as code",
@@ -30,7 +30,7 @@
     },
     {
       "name": "Observability",
-      "description": "Prometheus, Grafana, Loki, fluent-bit and Zabbix."
+      "description": "Prometheus, Grafana, Loki, Fluent Bit and Zabbix."
     },
     {
       "name": "Linux and networking",
@@ -42,7 +42,7 @@
     },
     {
       "name": "ITSM and processes",
-      "description": "OpenText/Micro Focus Service Manager, ITIL v4, change management, runbooks and technical documentation."
+      "description": "Micro Focus/OpenText Service Manager, ITIL v4, change management, runbooks and technical documentation."
     },
     {
       "name": "Applied AI",
@@ -59,7 +59,7 @@
         "Deployed the platform services: Traefik, Vault with External Secrets, GitLab with registry and runners, and Argo CD on a hub cluster that managed development and staging.",
         "Operated workloads on AWS EKS (development, staging and production) with Argo CD, promoting Helm values per environment, and built GitLab CI pipelines that pushed images to Amazon ECR.",
         "Delivered services through GitOps on on-premises RKE2 clusters and supported moving one application from EKS to RKE2, in staging.",
-        "Set up observability for the new platform with Prometheus, Grafana, Loki and fluent-bit, and worked on Zabbix operations, with severity-based alerts.",
+        "Set up observability for the new platform with Prometheus, Grafana, Loki and Fluent Bit, and worked on Zabbix operations, with severity-based alerts.",
         "Configured NGINX as a reverse proxy for multiple applications and supported critical applications on Linux, with log analysis, troubleshooting and L2/L3 incident handling."
       ]
     },
@@ -90,7 +90,7 @@
       "description": [
         "Customized Micro Focus/OpenText Service Manager in JavaScript and RAD and integrated it with other systems through REST APIs.",
         "Automated IT routines with PowerShell and wrote Python integration tests with Selenium and Beautiful Soup.",
-        "Worked within ITIL v4 incident, problem and change processes, with SQL Server and support for the platform's users."
+        "Worked within ITIL v4 incident, problem and change processes, used SQL Server and supported the platform's users."
       ]
     },
     {
@@ -139,23 +139,28 @@
   "projects": [
     {
       "name": "dw3-switch",
-      "description": "Unofficial native port of Digimon World 3 (PS1) to Nintendo Switch and PC, with no emulator: the C code of the game's public decompilation is compiled for both platforms. With AI agents (Claude Code, Cursor and Codex), I made the Switch platform layer, the Python tooling and the CI that builds, tests and publishes each version. It is in public beta and includes no game files. Code: https://github.com/Larbaco/dw3-switch"
+      "description": "Unofficial native port of Digimon World 3 (PS1) to Nintendo Switch and PC, with no emulator: the C code of the game's public decompilation is compiled for both platforms. With AI agents (Claude Code, Cursor and Codex), I made the Switch platform layer, the Python tooling and the CI that builds, tests and publishes each version. It is in public beta and includes no game files.",
+      "url": "https://github.com/Larbaco/dw3-switch"
     },
     {
       "name": "larbaco.com",
-      "description": "This website, built with React and Vite: resume and projects in Portuguese and English from JSON files, a print version of the resume, and hosting on Firebase with a Content Security Policy (CSP). Code: https://github.com/Larbaco/larbaco.com"
+      "description": "This website, built with React and Vite: resume and projects in Portuguese and English from JSON files, a printable resume, Firebase Hosting and a Content Security Policy (CSP).",
+      "url": "https://github.com/Larbaco/larbaco.com"
     },
     {
       "name": "Resume editor",
-      "description": "Self-hosted resume editor in Portuguese and English, with a REST API in Node.js and Express, a framework-free JavaScript frontend and data in JSON files. Code: https://github.com/Larbaco/resume-editor"
+      "description": "Self-hosted resume editor in Portuguese and English, with a REST API in Node.js and Express, a framework-free JavaScript frontend and data in JSON files.",
+      "url": "https://github.com/Larbaco/resume-editor"
     },
     {
       "name": "Zelda-NeAI",
-      "description": "Recreation of the map of The Legend of Zelda (NES) in Python with the Arcade library: tile map, collision and transitions between rooms. Control by agents trained with NEAT (neuroevolution) is planned and not implemented yet. Code: https://github.com/Larbaco/Zelda-NeAI"
+      "description": "Recreation of the map of The Legend of Zelda (NES) in Python with the Arcade library: tile map, collision and transitions between rooms. Control by agents trained with NEAT (neuroevolution) is planned and not implemented yet.",
+      "url": "https://github.com/Larbaco/Zelda-NeAI"
     },
     {
       "name": "MatrizEsparsa",
-      "description": "Data Structures II assignment at UFMT, done in a team of two: sparse matrices in C with linked lists (addition, multiplication, insertion, removal and search), a command-line interface and Python scripts that generate the inputs. Code: https://github.com/Larbaco/MatrizEsparsa"
+      "description": "Data Structures II assignment at UFMT, done in a team of two: sparse matrices in C with linked lists (addition, multiplication, insertion, removal and search), a command-line interface and Python scripts that generate the inputs.",
+      "url": "https://github.com/Larbaco/MatrizEsparsa"
     }
   ],
   "languages": [

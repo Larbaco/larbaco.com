@@ -31,10 +31,10 @@ export default function HiddenResume() {
 
   const sectionTitles = {
     summary: isPt ? 'Resumo Profissional' : 'Professional Summary',
-    skills: isPt ? 'Competências Técnicas' : 'Technical Skills',
+    skills: isPt ? 'Habilidades Técnicas' : 'Technical Skills',
     experience: isPt ? 'Experiência Profissional' : 'Professional Experience',
     certifications: isPt ? 'Certificações' : 'Certifications',
-    education: isPt ? 'Formação' : 'Education',
+    education: isPt ? 'Formação Acadêmica' : 'Education',
     projects: isPt ? 'Projetos Selecionados' : 'Selected Projects',
     languages: isPt ? 'Idiomas' : 'Languages'
   };
@@ -154,6 +154,7 @@ export default function HiddenResume() {
               <section key={index} className="resume-entry compact-entry">
                 <h3>{project.name}</h3>
                 {project.description && <p>{project.description}</p>}
+                {project.url && <p>{isPt ? 'Código' : 'Code'}: <a href={project.url}>{project.url.replace('https://', '')}</a></p>}
                 {project.technologies && (
                   <p className="project-tech">
                     <strong>{labels.technologies}:</strong> {project.technologies}

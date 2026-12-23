@@ -65,6 +65,9 @@ export default function Contact() {
         </div>
 
         <div className="contact-panel">
+          <span role="status" className="visually-hidden">
+            {copyResult.href ? `${copyResult.copied ? copiedLabel : failedLabel}: ${primaryItems.find((item) => item.href === copyResult.href)?.label}` : ""}
+          </span>
           <section className="contact-primary" aria-label={language === "pt" ? "Contatos principais" : "Primary contact"}>
             {primaryItems.map((item, index) => (
               <article key={item.href} className={`contact-card ${index === 0 ? "contact-card-main" : ""}`}>
@@ -73,7 +76,7 @@ export default function Contact() {
                   <h2>{item.label}</h2>
                   <a href={item.href}>{item.value}</a>
                 </div>
-                <button type="button" onClick={() => handleCopy(item)} aria-label={`${getLabel(item)}: ${item.label}`}>
+                <button type="button" onClick={() => handleCopy(item)} aria-label={`${copyLabel}: ${item.label}`}>
                   {getLabel(item)}
                 </button>
               </article>

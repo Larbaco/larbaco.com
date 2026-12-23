@@ -53,7 +53,8 @@ export const APP_CONFIG = {
       ui: {
         openMenu: "Open menu",
         closeMenu: "Close menu",
-        printFormat: "View Print Format"
+        printFormat: "View print version",
+        skipToContent: "Skip to content"
       },
       content: {
         notFound: {
@@ -88,10 +89,10 @@ export const APP_CONFIG = {
         },
         about: {
           title: "DevOps and Platform Engineer",
-          intro: "About 3 years in DevOps and 8 in IT, mostly in the public sector. In 2026 the focus became platform engineering: Kubernetes, Terraform and GitOps.",
+          intro: "About 3 years in DevOps and 8 in IT, mostly in the public sector. In 2026 my focus shifted to platform engineering: Kubernetes, Terraform and GitOps.",
           details: [
             "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS, including production, with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, the AWS infrastructure for an AWX platform and applied its prototype.",
-            "Before that, I built Azure DevOps pipelines with deployment to OpenShift at the National Mining Agency and customized the IT service management system of the Central Bank of Brazil in JavaScript, with integrations through REST APIs."
+            "Before that, I built Azure DevOps pipelines with deployment to OpenShift at the National Mining Agency and customized the Central Bank of Brazil's IT service management system in JavaScript, with integrations through REST APIs."
           ],
           stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
           timelineTitle: "Professional journey",
@@ -125,7 +126,7 @@ export const APP_CONFIG = {
             },
             {
               title: "Practical automation",
-              description: "I automate repeated work where it improves reliability, traceability or delivery speed."
+              description: "I automate repetitive work where it improves reliability, traceability or delivery speed."
             },
             {
               title: "Useful documentation",
@@ -133,7 +134,7 @@ export const APP_CONFIG = {
             },
             {
               title: "Cross-team support",
-              description: "I work across development, infrastructure and operations to keep services moving."
+              description: "I work across development, infrastructure and operations to keep services running."
             }
           ],
           cta: {
@@ -186,7 +187,8 @@ export const APP_CONFIG = {
       ui: {
         openMenu: "Abrir menu",
         closeMenu: "Fechar menu",
-        printFormat: "Ver formato de impressão"
+        printFormat: "Ver versão para impressão",
+        skipToContent: "Pular para o conteúdo"
       },
       content: {
         notFound: {
@@ -198,7 +200,7 @@ export const APP_CONFIG = {
           quote: "A vida é fluida e passageira, devemos dar o nosso melhor em tudo que fazemos.",
           name: "Thiago Cabral",
           role: "Engenheiro DevOps e de Plataforma",
-          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD (desenvolvimento e homologação), operei cargas em produção no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
+          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD (desenvolvimento e homologação), operei cargas de trabalho em produção no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
           ctas: [
             { label: "Currículo", href: "/resume", variant: "primary" },
             { label: "Projetos", href: "/projects", variant: "secondary" },
@@ -223,7 +225,7 @@ export const APP_CONFIG = {
           title: "Engenheiro DevOps e de Plataforma",
           intro: "Cerca de 3 anos em DevOps e 8 em TI, a maior parte no setor público. Em 2026 o foco passou a ser engenharia de plataforma: Kubernetes, Terraform e GitOps.",
           details: [
-            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas no AWS EKS, inclusive em produção, com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX e apliquei o protótipo.",
+            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas de trabalho no AWS EKS, inclusive em produção, com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX e apliquei o protótipo.",
             "Antes, construí pipelines no Azure DevOps com deploy em OpenShift na Agência Nacional de Mineração e customizei o sistema de gestão de serviços de TI do Banco Central do Brasil em JavaScript, com integrações por APIs REST."
           ],
           stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
@@ -266,7 +268,7 @@ export const APP_CONFIG = {
             },
             {
               title: "Apoio entre times",
-              description: "Atuo entre desenvolvimento, infraestrutura e operação para manter os serviços evoluindo."
+              description: "Atuo entre desenvolvimento, infraestrutura e operação para manter os serviços funcionando."
             }
           ],
           cta: {
@@ -333,6 +335,7 @@ function App() {
           <Route path="/hidden-resume" element={<HiddenResume />} />
           <Route path="/*" element={
             <div className="main-div">
+              <a className="skip-link" href="#content">{APP_CONFIG.translations[language].ui.skipToContent}</a>
               {/* Header Section */}
           <div className="topSide">
             <nav className="navbar">
@@ -382,6 +385,8 @@ function App() {
                   className={`flag-btn ${language === 'en' ? 'active' : ''}`}
                   onClick={() => handleLanguageChange('en')}
                   aria-label="English"
+                  aria-pressed={language === 'en'}
+                  lang="en"
                 >
                   <img
                     src={usFlag}
@@ -393,6 +398,8 @@ function App() {
                   className={`flag-btn ${language === 'pt' ? 'active' : ''}`}
                   onClick={() => handleLanguageChange('pt')}
                   aria-label="Português"
+                  aria-pressed={language === 'pt'}
+                  lang="pt"
                 >
                   <img
                     src={brFlag}
@@ -404,7 +411,7 @@ function App() {
             </nav>
           </div>
 
-          <div className="bottomSide">
+          <main id="content" className="bottomSide" tabIndex={-1}>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/projects" element={<Projects />} />
@@ -413,7 +420,7 @@ function App() {
               <Route path="/resume" element={<Resume />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
-          </div>
+          </main>
           <Footer />
         </div>
         } />

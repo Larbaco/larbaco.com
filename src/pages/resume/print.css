@@ -6,6 +6,7 @@
   }
 
   /* Hide non-resume page elements */
+  .skip-link,
   .topSide,
   .footer-div {
     display: none !important;
@@ -101,8 +102,11 @@
   }
 
   /* Section headers — remove interactive styling in print */
-  .resume .section-header {
+  .resume .section-heading-row {
     break-after: avoid;
+  }
+
+  .resume .section-header {
     cursor: default !important;
     display: block !important;
     user-select: auto !important;
