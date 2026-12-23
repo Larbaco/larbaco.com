@@ -15,16 +15,22 @@ Live at [larbaco.com](https://larbaco.com)
 
 ## Tech Stack
 
-- React 18 + React Router 6
+- React 18 + React Router 7
 - Vite
-- Bootstrap 5.3
 - Firebase Hosting
 
 ## Local Development
 
 ```bash
-npm install
-npm start
+npm ci
+npm run dev
+```
+
+## Checks
+
+```bash
+npm test -- --run
+npm audit
 ```
 
 ## Deploy
@@ -40,5 +46,5 @@ All rights reserved. This is a personal project — not open for contributions.
 
 ---
 
-**Thiago Cabral** — Backend Developer and DevOps Analyst
+**Thiago Cabral** — DevOps and Platform Engineer
 [LinkedIn](https://www.linkedin.com/in/thiagoocabral/) · [GitHub](https://github.com/Larbaco)

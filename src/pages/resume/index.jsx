@@ -75,7 +75,7 @@ export default function Resume() {
     contact: language === 'pt' ? 'Contato direto' : 'Direct contact',
     overview: language === 'pt' ? 'Visão rápida' : 'Snapshot',
     experience: language === 'pt' ? 'Experiências' : 'Experience',
-    skills: language === 'pt' ? 'Skills técnicas' : 'Technical skills',
+    skills: language === 'pt' ? 'Habilidades técnicas' : 'Technical skills',
     certifications: language === 'pt' ? 'Certificações' : 'Certifications',
     projects: language === 'pt' ? 'Projetos' : 'Projects'
   };
@@ -220,11 +220,13 @@ export default function Resume() {
                     <div key={index} className="skill-item">
                       <div className="skill-header">
                         <h4>{skill.name}</h4>
-                        <div className="skill-strength">
-                          {[...Array(5)].map((_, i) => (
-                            <span key={i} className={`strength-dot ${i < skill.strength ? 'filled' : ''}`} />
-                          ))}
-                        </div>
+                        {skill.strength && (
+                          <div className="skill-strength">
+                            {[...Array(5)].map((_, i) => (
+                              <span key={i} className={`strength-dot ${i < skill.strength ? 'filled' : ''}`} />
+                            ))}
+                          </div>
+                        )}
                       </div>
                       {skill.description && <p className="skill-description">{skill.description}</p>}
                     </div>

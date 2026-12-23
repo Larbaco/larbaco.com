@@ -46,13 +46,10 @@ export const APP_CONFIG = {
       },
       content: {
         home: {
-          title: "Discover",
-          subTitle: "Some facets of me",
-          text: "",
           quote: "Life is fluid and fleeting, we must do our best in everything we do.",
           name: "Thiago Cabral",
-          role: "Backend Developer and DevOps Analyst",
-          summary: "I build reliable systems, automate workflows and support applications where operational clarity matters.",
+          role: "DevOps and Platform Engineer",
+          summary: "About 3 years in DevOps and 8 in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD, operated workloads on AWS EKS and built CI/CD pipelines for federal agencies.",
           ctas: [
             { label: "Resume", href: "/resume", variant: "primary" },
             { label: "Projects", href: "/projects", variant: "secondary" },
@@ -64,51 +61,23 @@ export const APP_CONFIG = {
             { label: "Status", value: "Open to opportunities" }
           ],
           stackTitle: "Stack snapshot",
-          stack: ["Java", "Linux", "GitLab", "Argo CD", "OpenShift", "SQL"],
+          stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
           focusTitle: "Current focus",
           focus: [
-            { title: "Backend", description: "APIs and services" },
-            { title: "Linux Apps", description: "Support and troubleshooting" },
-            { title: "CI/CD", description: "Delivery automation" },
-            { title: "GitOps", description: "Git-driven deployments" }
+            { title: "Platform", description: "Kubernetes with Terraform" },
+            { title: "GitOps", description: "Argo CD and Helm" },
+            { title: "CI/CD", description: "Pipelines and container images" },
+            { title: "Operations", description: "Prometheus, Grafana and Zabbix" }
           ]
         },
         about: {
-          title: "Backend Developer and DevOps Analyst",
-          intro: "I work at the intersection of backend development, Linux application support and DevOps practices for public-sector and mission-critical environments.",
+          title: "DevOps and Platform Engineer",
+          intro: "About 3 years in DevOps and 8 in IT, mostly in the public sector. In 2026 the focus became platform engineering: Kubernetes, Terraform and GitOps.",
           details: [
-            "My background includes projects for Banco Central do Brasil, the Brazilian National Mining Agency and the Brazilian Ministry of Labor and Employment, with hands-on work in Java, REST APIs, GitLab, Argo CD, Azure DevOps, Docker, OpenShift, SQL and PowerShell.",
-            "I focus on reliable application operations, clear deployment workflows, practical automation and technical documentation that helps teams keep services running with less ambiguity."
+            "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, and applied the AWS prototype of an AWX platform.",
+            "Before that, I built Azure DevOps pipelines with deployment to OpenShift at the National Mining Agency and customized the IT service management system of Banco Central do Brasil in JavaScript, with integrations through REST APIs."
           ],
-          sections: [
-            {
-              title: "What I do",
-              items: [
-                "Backend development and REST API integration",
-                "Linux application support, log analysis and troubleshooting",
-                "CI/CD, GitOps and OpenShift deployment workflows",
-                "ITSM and ITIL-based service operations"
-              ]
-            },
-            {
-              title: "Where I have worked",
-              items: [
-                "Banco Central do Brasil",
-                "Brazilian National Mining Agency (ANM)",
-                "Brazilian Ministry of Labor and Employment (MTE)"
-              ]
-            },
-            {
-              title: "How I work",
-              items: [
-                "Operational clarity before complexity",
-                "Practical automation where it reduces repeated work",
-                "Documentation that helps teams diagnose, deploy and recover",
-                "Collaboration across development, infrastructure and operations"
-              ]
-            }
-          ],
-          stack: ["Java", "Linux", "GitLab", "Argo CD", "OpenShift", "SQL"],
+          stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
           timelineTitle: "Professional journey",
           timeline: [
             {
@@ -118,13 +87,18 @@ export const APP_CONFIG = {
             },
             {
               period: "2024 - 2025",
-              company: "Brazilian National Mining Agency",
-              role: "Azure DevOps and OpenShift pipelines"
+              company: "National Mining Agency (ANM)",
+              role: "Azure DevOps pipelines and OpenShift deployments"
             },
             {
               period: "2026",
-              company: "Brazilian Ministry of Labor and Employment",
-              role: "Linux applications and GitOps support"
+              company: "Ministry of Labor and Employment (MTE)",
+              role: "Kubernetes platform, GitOps and Linux applications"
+            },
+            {
+              period: "2026",
+              company: "Global IT services provider",
+              role: "Platform engineering on AWS, in parallel"
             }
           ],
           workflowTitle: "How I work",
@@ -158,7 +132,7 @@ export const APP_CONFIG = {
         contact: {
           title: "Contact",
           intro: "For professional opportunities, technical collaboration or direct contact, use any of the channels below.",
-          availability: "Open to backend, DevOps, Linux application support and CI/CD opportunities.",
+          availability: "Open to opportunities in DevOps, platform engineering, Kubernetes and cloud.",
           responseNote: "Best channels: email or LinkedIn.",
           items: [
             { group: "Primary", label: "Email", value: "thiagoo.cabral@gmail.com", href: "mailto:thiagoo.cabral@gmail.com", copyValue: "thiagoo.cabral@gmail.com" },
@@ -168,7 +142,6 @@ export const APP_CONFIG = {
             { group: "Website", label: "Website", value: "larbaco.com", href: "https://larbaco.com" }
           ]
         },
-        // Add other pages similarly
       }
     },
     pt: {
@@ -189,13 +162,10 @@ export const APP_CONFIG = {
       },
       content: {
         home: {
-          title: "Descubra",
-          subTitle: "Algumas facetas minhas",
-          text: "",
           quote: "A vida é fluida e passageira, devemos dar o nosso melhor em tudo que fazemos.",
           name: "Thiago Cabral",
-          role: "Desenvolvedor Backend e Analista DevOps",
-          summary: "Construo sistemas confiáveis, automatizo fluxos de trabalho e apoio aplicações onde clareza operacional é essencial.",
+          role: "Engenheiro DevOps e de Plataforma",
+          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD, operei cargas no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
           ctas: [
             { label: "Currículo", href: "/resume", variant: "primary" },
             { label: "Projetos", href: "/projects", variant: "secondary" },
@@ -207,51 +177,23 @@ export const APP_CONFIG = {
             { label: "Status", value: "Aberto a oportunidades" }
           ],
           stackTitle: "Stack principal",
-          stack: ["Java", "Linux", "GitLab", "Argo CD", "OpenShift", "SQL"],
+          stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
           focusTitle: "Foco atual",
           focus: [
-            { title: "Backend", description: "APIs e serviços" },
-            { title: "Linux Apps", description: "Suporte e troubleshooting" },
-            { title: "CI/CD", description: "Automação de entrega" },
-            { title: "GitOps", description: "Deploys orientados por Git" }
+            { title: "Plataforma", description: "Kubernetes com Terraform" },
+            { title: "GitOps", description: "Argo CD e Helm" },
+            { title: "CI/CD", description: "Pipelines e imagens de contêiner" },
+            { title: "Operação", description: "Prometheus, Grafana e Zabbix" }
           ]
         },
         about: {
-          title: "Desenvolvedor Backend e Analista DevOps",
-          intro: "Atuo na interseção entre desenvolvimento backend, suporte a aplicações Linux e práticas DevOps em ambientes públicos e de missão crítica.",
+          title: "Engenheiro DevOps e de Plataforma",
+          intro: "Cerca de 3 anos em DevOps e 8 em TI, a maior parte no setor público. Em 2026 o foco passou a ser engenharia de plataforma: Kubernetes, Terraform e GitOps.",
           details: [
-            "Minha trajetória inclui projetos para o Banco Central do Brasil, Agência Nacional de Mineração e Ministério do Trabalho e Emprego, com atuação prática em Java, APIs REST, GitLab, Argo CD, Azure DevOps, Docker, OpenShift, SQL e PowerShell.",
-            "Meu foco é apoiar operações confiáveis, fluxos de implantação claros, automações pragmáticas e documentação técnica que reduza ambiguidade na sustentação de serviços."
+            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas no AWS EKS com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, e apliquei o protótipo na AWS de uma plataforma AWX.",
+            "Antes, construí pipelines no Azure DevOps com deploy em OpenShift na Agência Nacional de Mineração e customizei o sistema de gestão de serviços de TI do Banco Central do Brasil em JavaScript, com integrações por APIs REST."
           ],
-          sections: [
-            {
-              title: "O que eu faço",
-              items: [
-                "Desenvolvimento backend e integração com APIs REST",
-                "Suporte a aplicações Linux, análise de logs e troubleshooting",
-                "CI/CD, GitOps e fluxos de deploy em OpenShift",
-                "ITSM e operação de serviços baseada em ITIL"
-              ]
-            },
-            {
-              title: "Onde atuei",
-              items: [
-                "Banco Central do Brasil",
-                "Agência Nacional de Mineração (ANM)",
-                "Ministério do Trabalho e Emprego (MTE)"
-              ]
-            },
-            {
-              title: "Como trabalho",
-              items: [
-                "Clareza operacional antes de complexidade",
-                "Automação pragmática onde reduz trabalho repetitivo",
-                "Documentação que ajuda times a diagnosticar, implantar e recuperar",
-                "Colaboração entre desenvolvimento, infraestrutura e operação"
-              ]
-            }
-          ],
-          stack: ["Java", "Linux", "GitLab", "Argo CD", "OpenShift", "SQL"],
+          stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
           timelineTitle: "Jornada profissional",
           timeline: [
             {
@@ -261,13 +203,18 @@ export const APP_CONFIG = {
             },
             {
               period: "2024 - 2025",
-              company: "Agência Nacional de Mineração",
-              role: "Pipelines Azure DevOps e OpenShift"
+              company: "Agência Nacional de Mineração (ANM)",
+              role: "Pipelines no Azure DevOps e deploy em OpenShift"
             },
             {
               period: "2026",
-              company: "Ministério do Trabalho e Emprego",
-              role: "Aplicações Linux e suporte GitOps"
+              company: "Ministério do Trabalho e Emprego (MTE)",
+              role: "Plataforma Kubernetes, GitOps e aplicações Linux"
+            },
+            {
+              period: "2026",
+              company: "Provedor global de serviços de TI",
+              role: "Engenharia de plataforma na AWS, em paralelo"
             }
           ],
           workflowTitle: "Como trabalho",
@@ -301,7 +248,7 @@ export const APP_CONFIG = {
         contact: {
           title: "Contato",
           intro: "Para oportunidades profissionais, colaboração técnica ou contato direto, use qualquer um dos canais abaixo.",
-          availability: "Aberto a oportunidades em backend, DevOps, suporte a aplicações Linux e CI/CD.",
+          availability: "Aberto a oportunidades em DevOps, engenharia de plataforma, Kubernetes e nuvem.",
           responseNote: "Melhores canais: e-mail ou LinkedIn.",
           items: [
             { group: "Principal", label: "E-mail", value: "thiagoo.cabral@gmail.com", href: "mailto:thiagoo.cabral@gmail.com", copyValue: "thiagoo.cabral@gmail.com" },
@@ -311,7 +258,6 @@ export const APP_CONFIG = {
             { group: "Site", label: "Site", value: "larbaco.com", href: "https://larbaco.com" }
           ]
         },
-        // Add other pages similarly
       }
     }
   }
