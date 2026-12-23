@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { LanguageContext } from "../../App";
 import "./styles.css";
 
-export default function about() {
+export default function About() {
   const { language, translations } = useContext(LanguageContext);
   const content = translations[language].content.about;
 
