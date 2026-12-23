@@ -114,7 +114,7 @@ export default function Resume() {
           <div className="header-left">
             <div className="profile-picture">
               <img
-                src={`${import.meta.env.BASE_URL}images/profile.png`}
+                src={`${import.meta.env.BASE_URL}images/profile-354.webp`}
                 alt={resumeData.baseInfo.name}
                 onError={(e) => e.target.src = `${import.meta.env.BASE_URL}images/logo192.png`}
               />
