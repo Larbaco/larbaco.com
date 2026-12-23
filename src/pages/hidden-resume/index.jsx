@@ -100,7 +100,7 @@ export default function HiddenResume() {
           </section>
         )}
 
-        <section className="resume-section">
+        <section className="resume-section can-break">
           <h2>{sectionTitles.experience}</h2>
           {resumeData.experience.map((experience, index) => (
             <section key={index} className="resume-entry">

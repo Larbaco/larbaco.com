@@ -12,6 +12,12 @@
     display: none !important;
   }
 
+  .main-div {
+    display: block !important;
+    min-height: auto !important;
+    padding: 0 !important;
+  }
+
   /* Reset bottomSide layout for print (resume lives inside it) */
   .bottomSide {
     display: block !important;
@@ -47,6 +53,18 @@
 
   /* Resume container: white background, full width */
   .resume {
+    /* The dark theme tokens would print light text on white paper */
+    --bg-canvas: #ffffff;
+    --bg-surface: #ffffff;
+    --border-default: #d1d5db;
+    --text-primary: #111111;
+    --text-secondary: #333333;
+    --accent-blue: #0369a1;
+    --accent-green: #0f766e;
+
+    /* Repeats the padding on every page, since @page has no margin */
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
     background: white !important;
     width: 100% !important;
     padding: 10mm 15mm !important;
@@ -85,6 +103,7 @@
 
   /* Section headers — remove interactive styling in print */
   .resume .section-header {
+    break-after: avoid;
     cursor: default !important;
     display: block !important;
     user-select: auto !important;

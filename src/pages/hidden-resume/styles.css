@@ -80,10 +80,16 @@
   margin-top: 13px;
 }
 
+/* long section: breaks between entries instead of jumping to the next page */
+.resume-section.can-break {
+  break-inside: auto;
+}
+
 .resume-section h2 {
   border-bottom: 1px solid #d1d5db;
   color: #0f766e;
   font-size: 10.2pt;
+  break-after: avoid;
   letter-spacing: 0.08em;
   margin: 0 0 7px;
   padding-bottom: 3px;
@@ -234,6 +240,9 @@
   }
 
   .resume-sheet {
+    /* Repeats the padding on every page, since @page has no margin */
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
     box-shadow: none;
     min-height: auto;
     padding: 12mm 14mm;
