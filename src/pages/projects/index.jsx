@@ -53,14 +53,14 @@ export default function Projects() {
     <div className="page-container projects-page">
       <section className="projects-header">
         <p>{pageCopy.label}</p>
-        <h3>{pageCopy.title}</h3>
+        <h1>{pageCopy.title}</h1>
         <span>{pageCopy.intro}</span>
       </section>
 
       <section className="project-featured" aria-label={pageCopy.featured}>
         <div className="project-featured-copy">
           <span>{pageCopy.featured} · {featuredProject.kind}</span>
-          <h4>{featuredProject.title}</h4>
+          <h2>{featuredProject.title}</h2>
           <p>{featuredProject.description}</p>
           <ProjectActions project={featuredProject} copy={pageCopy} />
         </div>
@@ -86,7 +86,7 @@ export default function Projects() {
             <article key={project.id} className="project-card">
               <div className="project-body">
                 <span>{project.kind}</span>
-                <h4>{project.title}</h4>
+                <h2>{project.title}</h2>
                 <p>{project.description}</p>
                 <ProjectActions project={project} copy={pageCopy} />
               </div>

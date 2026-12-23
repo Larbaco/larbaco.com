@@ -12,7 +12,7 @@ export default function about() {
       <section className="about-hero">
         <div className="about-intro">
           <p className="about-label">03 / {language === "pt" ? "Sobre" : "About"}</p>
-          <h3>{content.title}</h3>
+          <h1>{content.title}</h1>
           <p className="about-lead">{content.intro}</p>
 
           <div className="about-copy">
@@ -40,7 +40,7 @@ export default function about() {
           {content.timeline.map((item) => (
             <article key={item.company} className="timeline-item">
               <span>{item.period}</span>
-              <h4>{item.company}</h4>
+              <h2>{item.company}</h2>
               <p>{item.role}</p>
             </article>
           ))}
@@ -54,7 +54,7 @@ export default function about() {
         <div className="workflow-grid">
           {content.workflow.map((item) => (
             <article key={item.title} className="about-section">
-              <h4>{item.title}</h4>
+              <h2>{item.title}</h2>
               <p>{item.description}</p>
             </article>
           ))}

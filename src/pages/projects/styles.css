@@ -20,7 +20,7 @@
   text-transform: uppercase;
 }
 
-.projects-header h3 {
+.projects-header h1 {
   color: var(--text-primary);
   font-family: var(--font-mono);
   font-size: var(--type-3xl);
@@ -53,7 +53,7 @@
   align-self: center;
 }
 
-.project-featured-copy h4 {
+.project-featured-copy h2 {
   color: var(--text-primary);
   font-family: var(--font-mono);
   font-size: var(--type-2xl);
@@ -167,7 +167,7 @@
   padding: var(--space-5);
 }
 
-.project-body h4 {
+.project-body h2 {
   color: var(--text-primary);
   font-family: var(--font-mono);
   font-size: var(--type-lg);

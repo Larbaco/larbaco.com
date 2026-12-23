@@ -25,7 +25,7 @@ export default function contact() {
       <section className="contact-shell">
         <div className="contact-header">
           <p className="contact-label">04 / {content.title}</p>
-          <h3>{content.title}</h3>
+          <h1>{content.title}</h1>
           <p className="contact-intro">{content.intro}</p>
           <p className="contact-availability">{content.availability}</p>
           <p className="contact-note">{content.responseNote}</p>
@@ -37,7 +37,7 @@ export default function contact() {
               <article key={item.href} className={`contact-card ${index === 0 ? "contact-card-main" : ""}`}>
                 <div>
                   <span className="contact-group">{item.group}</span>
-                  <h4>{item.label}</h4>
+                  <h2>{item.label}</h2>
                   <a href={item.href}>{item.value}</a>
                 </div>
                 <button type="button" onClick={() => handleCopy(item)}>
@@ -52,7 +52,7 @@ export default function contact() {
               <article key={item.href} className="contact-card contact-card-compact">
                 <div>
                   <span className="contact-group">{item.group}</span>
-                  <h4>{item.label}</h4>
+                  <h2>{item.label}</h2>
                   <a
                     href={item.href}
                     target={item.href.startsWith("http") ? "_blank" : undefined}

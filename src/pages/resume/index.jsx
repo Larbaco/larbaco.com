@@ -219,7 +219,7 @@ export default function Resume() {
                   {resumeData.technical_skills.map((skill, index) => (
                     <div key={index} className="skill-item">
                       <div className="skill-header">
-                        <h4>{skill.name}</h4>
+                        <h3>{skill.name}</h3>
                         {skill.strength && (
                           <div className="skill-strength">
                             {[...Array(5)].map((_, i) => (
