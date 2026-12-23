@@ -21,8 +21,8 @@ export default function HiddenResume() {
     loadResumeData();
   }, [language]);
 
-  if (error) return <div className="hidden-resume-status">Error: {error}</div>;
-  if (!resumeData) return <div className="hidden-resume-status">Loading...</div>;
+  if (error) return <div className="hidden-resume-status">{language === 'pt' ? 'Erro' : 'Error'}: {error}</div>;
+  if (!resumeData) return <div className="hidden-resume-status">{language === 'pt' ? 'Carregando...' : 'Loading...'}</div>;
 
   const isPt = language === 'pt';
   const contact = resumeData.baseInfo.contact;
@@ -62,7 +62,7 @@ export default function HiddenResume() {
 
   return (
     <main className="hidden-resume-page">
-      <article className="resume-sheet" aria-label={`${resumeData.baseInfo.name} resume`}>
+      <article className="resume-sheet" aria-label={`${isPt ? 'Currículo de' : 'Resume of'} ${resumeData.baseInfo.name}`}>
         <header className="resume-header">
           <div>
             <h1>{resumeData.baseInfo.name}</h1>

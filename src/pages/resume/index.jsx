@@ -77,8 +77,23 @@ export default function Resume() {
     experience: language === 'pt' ? 'Experiências' : 'Experience',
     skills: language === 'pt' ? 'Habilidades técnicas' : 'Technical skills',
     certifications: language === 'pt' ? 'Certificações' : 'Certifications',
-    projects: language === 'pt' ? 'Projetos' : 'Projects'
+    projects: language === 'pt' ? 'Projetos' : 'Projects',
+    open: language === 'pt' ? 'Abrir' : 'Open',
+    collapse: language === 'pt' ? 'Recolher' : 'Collapse',
+    error: language === 'pt' ? 'Erro' : 'Error',
+    loading: language === 'pt' ? 'Carregando...' : 'Loading...'
   };
+
+  // The visible label of the toggle comes from data-toggle, through styles.css
+  const headerProps = (section) => ({
+    onClick: () => toggleSection(section),
+    onKeyDown: (e) => handleKeyDown(e, section),
+    className: `section-header ${collapsedSections[section] ? 'collapsed' : ''}`,
+    role: 'button',
+    tabIndex: 0,
+    'aria-expanded': !collapsedSections[section],
+    'data-toggle': collapsedSections[section] ? resumeCopy.open : resumeCopy.collapse
+  });
 
   const contactItems = [
     { icon: faMapMarkerAlt, text: resumeData?.baseInfo?.contact?.location },
@@ -88,8 +103,8 @@ export default function Resume() {
     { icon: faLinkedin, text: resumeData?.baseInfo?.contact?.linkedin, url: resumeData?.baseInfo?.contact?.linkedin }
   ];
 
-  if (error) return <div className="resume error">Error: {error}</div>;
-  if (!resumeData) return <div className="resume loading">Loading...</div>;
+  if (error) return <div className="resume error">{resumeCopy.error}: {error}</div>;
+  if (!resumeData) return <div className="resume loading">{resumeCopy.loading}</div>;
 
   return (
     <div className="resume">
@@ -149,14 +164,7 @@ export default function Resume() {
 
         {/* 1. Summary */}
         <section className="section">
-          <h2
-            onClick={() => toggleSection('summary')}
-            onKeyDown={(e) => handleKeyDown(e, 'summary')}
-            className={`section-header ${collapsedSections.summary ? 'collapsed' : ''}`}
-            role="button"
-            tabIndex={0}
-            aria-expanded={!collapsedSections.summary}
-          >
+          <h2 {...headerProps('summary')}>
             <span className="section-index">{getSectionNumber('summary')}</span>
             <span>{sectionTitles.summary}</span>
           </h2>
@@ -167,14 +175,7 @@ export default function Resume() {
 
         {/* 2. Experience */}
         <section className="section">
-          <h2
-            onClick={() => toggleSection('experience')}
-            onKeyDown={(e) => handleKeyDown(e, 'experience')}
-            className={`section-header ${collapsedSections.experience ? 'collapsed' : ''}`}
-            role="button"
-            tabIndex={0}
-            aria-expanded={!collapsedSections.experience}
-          >
+          <h2 {...headerProps('experience')}>
             <span className="section-index">{getSectionNumber('experience')}</span>
             <span>{sectionTitles.experience}</span>
           </h2>
@@ -202,14 +203,7 @@ export default function Resume() {
         {/* 3. Skills */}
         {resumeData.technical_skills && (
           <section className="section">
-            <h2
-              onClick={() => toggleSection('skills')}
-              onKeyDown={(e) => handleKeyDown(e, 'skills')}
-              className={`section-header ${collapsedSections.skills ? 'collapsed' : ''}`}
-              role="button"
-              tabIndex={0}
-              aria-expanded={!collapsedSections.skills}
-            >
+            <h2 {...headerProps('skills')}>
               <span className="section-index">{getSectionNumber('skills')}</span>
               <span>{sectionTitles.skills}</span>
             </h2>
@@ -239,14 +233,7 @@ export default function Resume() {
 
         {/* 4. Education */}
         <section className="section">
-          <h2
-            onClick={() => toggleSection('education')}
-            onKeyDown={(e) => handleKeyDown(e, 'education')}
-            className={`section-header ${collapsedSections.education ? 'collapsed' : ''}`}
-            role="button"
-            tabIndex={0}
-            aria-expanded={!collapsedSections.education}
-          >
+          <h2 {...headerProps('education')}>
             <span className="section-index">{getSectionNumber('education')}</span>
             <span>{sectionTitles.education}</span>
           </h2>
@@ -266,14 +253,7 @@ export default function Resume() {
         {/* 5. Certifications */}
         {resumeData.certifications && (
           <section className="section">
-            <h2
-              onClick={() => toggleSection('certifications')}
-              onKeyDown={(e) => handleKeyDown(e, 'certifications')}
-              className={`section-header ${collapsedSections.certifications ? 'collapsed' : ''}`}
-              role="button"
-              tabIndex={0}
-              aria-expanded={!collapsedSections.certifications}
-            >
+            <h2 {...headerProps('certifications')}>
               <span className="section-index">{getSectionNumber('certifications')}</span>
               <span>{sectionTitles.certifications}</span>
             </h2>
@@ -295,14 +275,7 @@ export default function Resume() {
         {/* 6. Projects */}
         {resumeData.projects && (
           <section className="section">
-            <h2
-              onClick={() => toggleSection('projects')}
-              onKeyDown={(e) => handleKeyDown(e, 'projects')}
-              className={`section-header ${collapsedSections.projects ? 'collapsed' : ''}`}
-              role="button"
-              tabIndex={0}
-              aria-expanded={!collapsedSections.projects}
-            >
+            <h2 {...headerProps('projects')}>
               <span className="section-index">{getSectionNumber('projects')}</span>
               <span>{sectionTitles.projects}</span>
             </h2>
@@ -327,14 +300,7 @@ export default function Resume() {
         {/* 7. Languages */}
         {resumeData.languages && (
           <section className="section">
-            <h2
-              onClick={() => toggleSection('languages')}
-              onKeyDown={(e) => handleKeyDown(e, 'languages')}
-              className={`section-header ${collapsedSections.languages ? 'collapsed' : ''}`}
-              role="button"
-              tabIndex={0}
-              aria-expanded={!collapsedSections.languages}
-            >
+            <h2 {...headerProps('languages')}>
               <span className="section-index">{getSectionNumber('languages')}</span>
               <span>{sectionTitles.languages}</span>
             </h2>

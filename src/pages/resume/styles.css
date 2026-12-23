@@ -219,7 +219,7 @@
 
 .resume .section-header::after {
   color: var(--accent-blue);
-  content: "Collapse";
+  content: attr(data-toggle);
   font-family: var(--font-mono);
   font-size: var(--type-xs);
   font-weight: 500;
@@ -227,10 +227,6 @@
 
 .resume .section-header.collapsed {
   padding-bottom: 0;
-}
-
-.resume .section-header.collapsed::after {
-  content: "Open";
 }
 
 .resume .section-header:hover,
