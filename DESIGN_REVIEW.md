@@ -128,6 +128,20 @@ Scope: fixes only. Design improvements (all-caps labels, accent color, card layo
 
 **Status:** applied on this branch and approved by Thiago: 1 (mobile menu), 2 (footer translation), 4 (print button padding), 5 (print button label), 6 (document language), 12 (control border token on four components) and 13 (flag hit area). Section numbering follows option (a), the menu order. The sub-labels in Sobre became `03.1` and `03.2` so they do not clash with the page number `03`. Not applied: 3 (fixed footer covering content), 7 (meta description), 8 (per-page titles), 9 (`<h1>` on Projetos, Sobre and Contato), 10 (heading clipping) and 11 (focus and reduced motion).
 
+**Update, December 2026:** the items that were pending are applied, one commit each, and wait for Thiago's review.
+
+| Item | State |
+|---|---|
+| 1. Mobile menu | Completed: Escape now closes the menu. The brand no longer touches the edge of the bar and the current page is marked. Navbar change, needs approval. |
+| 3. Fixed footer | Applied: the footer is part of the page flow. Footer change, needs approval. |
+| 7. Meta description | Applied, in both languages. |
+| 8. Page titles | Applied, one per route and language. |
+| 9. `<h1>` | Applied on Projects, About and Contact. |
+| 10. Heading on mobile | Applied: "Thiago Cabral" fits in one line at 390px. |
+| 11. Focus and reduced motion | Applied. |
+
+From the first review: problem 5 (Projects page) is applied, with the delivery steps of the featured project in place of the large `01`. Problems 6 ("Foco atual" grid) and 7 (green accent, all-caps labels) are not applied, because Thiago decided to keep the grid, the `01 / Início` label and the panel gradient, and the palette is approved.
+
 Each step is verified with `npm run build`, `npx vitest run`, and a Playwright check at 390px and 1366px for every route (Início, Projetos, Currículo, Sobre, Contato).
 
 ### Group 1: needs approval (navbar and footer)
@@ -160,6 +174,8 @@ Each step is verified with `npm run build`, `npx vitest run`, and a Playwright c
 
 Any copy change must update all three places: `APP_CONFIG.translations` in `src/App.jsx`, `src/pages/projects/{en,pt}.json`, and `public/data/{en,pt}.json`.
 
+`src/content.test.jsx` fails when the PT and EN files differ in structure, dates or links.
+
 ## Next step
 
-Thiago to choose a direction (Option A or B) and approve Phase 1 (including the navbar and footer changes). Then implement Phase 1 on this branch under the chosen direction, run `npm run build` and `npx vitest run`, and ask for validation before Phase 2.
+Thiago to review the December 2026 update and approve or reject the navbar and footer commits.
