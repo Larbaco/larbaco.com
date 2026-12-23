@@ -82,15 +82,15 @@ export const APP_CONFIG = {
           title: "DevOps and Platform Engineer",
           intro: "About 3 years in DevOps and 8 in IT, mostly in the public sector. In 2026 the focus became platform engineering: Kubernetes, Terraform and GitOps.",
           details: [
-            "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, and applied the AWS prototype of an AWX platform.",
-            "Before that, I built Azure DevOps pipelines with deployment to OpenShift at the National Mining Agency and customized the IT service management system of Banco Central do Brasil in JavaScript, with integrations through REST APIs."
+            "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, the AWS infrastructure for an AWX platform and applied its prototype.",
+            "Before that, I built Azure DevOps pipelines with deployment to OpenShift at the National Mining Agency and customized the IT service management system of the Central Bank of Brazil in JavaScript, with integrations through REST APIs."
           ],
           stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
           timelineTitle: "Professional journey",
           timeline: [
             {
               period: "2021 - 2024",
-              company: "Banco Central do Brasil",
+              company: "Central Bank of Brazil",
               role: "Backend development and ITSM systems"
             },
             {
@@ -209,7 +209,7 @@ export const APP_CONFIG = {
           title: "Engenheiro DevOps e de Plataforma",
           intro: "Cerca de 3 anos em DevOps e 8 em TI, a maior parte no setor público. Em 2026 o foco passou a ser engenharia de plataforma: Kubernetes, Terraform e GitOps.",
           details: [
-            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas no AWS EKS com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, e apliquei o protótipo na AWS de uma plataforma AWX.",
+            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas no AWS EKS com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX e apliquei o protótipo.",
             "Antes, construí pipelines no Azure DevOps com deploy em OpenShift na Agência Nacional de Mineração e customizei o sistema de gestão de serviços de TI do Banco Central do Brasil em JavaScript, com integrações por APIs REST."
           ],
           stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],

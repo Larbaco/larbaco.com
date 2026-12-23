@@ -22,7 +22,7 @@
       "id": 2,
       "title": "larbaco.com",
       "kind": "Site / React",
-      "description": "Este site, feito em React e Vite: conteúdo em português e inglês a partir de arquivos JSON, currículo com versão para impressão e publicação no Firebase Hosting com política de segurança de conteúdo (CSP).",
+      "description": "Este site, feito em React e Vite: currículo e projetos em português e inglês a partir de arquivos JSON, versão do currículo para impressão e publicação no Firebase Hosting com política de segurança de conteúdo (CSP).",
       "demoUrl": "https://larbaco.com",
       "codeUrl": "https://github.com/Larbaco/larbaco.com"
     },
@@ -46,7 +46,7 @@
       "id": 5,
       "title": "MatrizEsparsa",
       "kind": "Algoritmos / C",
-      "description": "Trabalho de Estrutura de Dados na UFMT, feito em dupla: matrizes esparsas em C com listas encadeadas (soma, multiplicação, inserção, remoção e busca), interface de linha de comando e scripts Python que geram as entradas.",
+      "description": "Trabalho de Estrutura de Dados II na UFMT, feito em dupla: matrizes esparsas em C com listas encadeadas (soma, multiplicação, inserção, remoção e busca), interface de linha de comando e scripts Python que geram as entradas.",
       "demoUrl": "#",
       "codeUrl": "https://github.com/Larbaco/MatrizEsparsa"
     }

@@ -53,7 +53,7 @@
     {
       "title": "Analista de Aplicações Linux e DevOps",
       "dates": "2026-01 - 2026-12",
-      "company": "Stefanini Brasil, Ministério do Trabalho e Emprego (MTE), Brasília, BR",
+      "company": "Stefanini Brasil, Ministério do Trabalho e Emprego (MTE), Brasília, BR (remoto)",
       "description": [
         "Projetei e construí do zero, com Terraform, uma plataforma Kubernetes na Huawei Cloud, com módulo próprio de cluster, redes separadas por ambiente e estado remoto. Desenvolvimento e homologação ficaram no ar, validados com uma aplicação de exemplo; a produção não havia começado.",
         "Implantei os serviços da plataforma: Traefik, Vault com External Secrets, GitLab com registry e runners, e Argo CD em um cluster central que gerenciava desenvolvimento e homologação.",
@@ -68,7 +68,7 @@
       "company": "Provedor global de serviços de TI, cliente do setor automotivo (remoto, em paralelo)",
       "description": [
         "Escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX em Terraform e Terragrunt: 12 módulos, com EKS privado, VPC sem saída para a internet, RDS PostgreSQL, ECR, KMS, SQS e um papel IAM por componente.",
-        "Apliquei o protótipo na AWS em dezembro de 2026, com o AWX rodando no cluster, e corrigi as falhas da primeira aplicação em acesso ao EKS, add-ons e RDS. O ambiente de produção ficou codificado e não foi aplicado.",
+        "Apliquei o protótipo na AWS em dezembro de 2026, com o AWX rodando no cluster, e corrigi falhas da primeira aplicação, em acesso ao EKS, add-ons e RDS. O ambiente de produção ficou codificado e não foi aplicado.",
         "Projetei um fluxo de remediação assistida por IA, ainda não implantado: alertas de monitoramento chegam a um agente no Amazon Bedrock, que propõe playbooks autorizados do AWX e pede aprovação para ações de risco."
       ]
     },
@@ -142,7 +142,7 @@
     },
     {
       "name": "larbaco.com",
-      "description": "Este site, feito em React e Vite: conteúdo em português e inglês a partir de arquivos JSON, currículo com versão para impressão e publicação no Firebase Hosting com política de segurança de conteúdo (CSP). Código: https://github.com/Larbaco/larbaco.com"
+      "description": "Este site, feito em React e Vite: currículo e projetos em português e inglês a partir de arquivos JSON, versão do currículo para impressão e publicação no Firebase Hosting com política de segurança de conteúdo (CSP). Código: https://github.com/Larbaco/larbaco.com"
     },
     {
       "name": "Editor de currículo",
@@ -154,7 +154,7 @@
     },
     {
       "name": "MatrizEsparsa",
-      "description": "Trabalho de Estrutura de Dados na UFMT, feito em dupla: matrizes esparsas em C com listas encadeadas (soma, multiplicação, inserção, remoção e busca), interface de linha de comando e scripts Python que geram as entradas. Código: https://github.com/Larbaco/MatrizEsparsa"
+      "description": "Trabalho de Estrutura de Dados II na UFMT, feito em dupla: matrizes esparsas em C com listas encadeadas (soma, multiplicação, inserção, remoção e busca), interface de linha de comando e scripts Python que geram as entradas. Código: https://github.com/Larbaco/MatrizEsparsa"
     }
   ],
   "languages": [

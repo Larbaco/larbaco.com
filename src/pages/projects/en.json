@@ -22,7 +22,7 @@
       "id": 2,
       "title": "larbaco.com",
       "kind": "Website / React",
-      "description": "This website, built with React and Vite: Portuguese and English content from JSON files, a resume with a print version, and hosting on Firebase with a Content Security Policy (CSP).",
+      "description": "This website, built with React and Vite: resume and projects in Portuguese and English from JSON files, a print version of the resume, and hosting on Firebase with a Content Security Policy (CSP).",
       "demoUrl": "https://larbaco.com",
       "codeUrl": "https://github.com/Larbaco/larbaco.com"
     },
@@ -46,7 +46,7 @@
       "id": 5,
       "title": "MatrizEsparsa",
       "kind": "Algorithms / C",
-      "description": "Data Structures assignment at UFMT, done in a team of two: sparse matrices in C with linked lists (addition, multiplication, insertion, removal and search), a command-line interface and Python scripts that generate the inputs.",
+      "description": "Data Structures II assignment at UFMT, done in a team of two: sparse matrices in C with linked lists (addition, multiplication, insertion, removal and search), a command-line interface and Python scripts that generate the inputs.",
       "demoUrl": "#",
       "codeUrl": "https://github.com/Larbaco/MatrizEsparsa"
     }

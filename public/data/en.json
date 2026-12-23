@@ -10,7 +10,7 @@
       "linkedin": "https://www.linkedin.com/in/thiagoocabral/"
     }
   },
-  "professional_summary": "DevOps and platform engineer with about 3 years in DevOps and 8 years in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD, operated workloads on AWS EKS and applied the prototype of an AWX platform on AWS with Terraform and Terragrunt. I built CI/CD pipelines in GitLab CI and Azure DevOps, set up observability with Prometheus, Grafana and Loki, and supported critical Linux applications under ITIL processes. I worked on projects for Banco Central do Brasil, the National Mining Agency (ANM) and the Ministry of Labor and Employment (MTE).",
+  "professional_summary": "DevOps and platform engineer with about 3 years in DevOps and 8 years in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD, operated workloads on AWS EKS and applied the prototype of an AWX platform on AWS with Terraform and Terragrunt. I built CI/CD pipelines in GitLab CI and Azure DevOps, set up observability with Prometheus, Grafana and Loki, and supported critical Linux applications under ITIL processes. I worked on projects for the Central Bank of Brazil, the National Mining Agency (ANM) and the Ministry of Labor and Employment (MTE).",
   "technical_skills": [
     {
       "name": "Kubernetes",
@@ -53,7 +53,7 @@
     {
       "title": "Linux Applications and DevOps Analyst",
       "dates": "2026-01 - 2026-12",
-      "company": "Stefanini Brasil, Ministry of Labor and Employment (MTE), Brasília, Brazil",
+      "company": "Stefanini Brasil, Ministry of Labor and Employment (MTE), Brasília, Brazil (remote)",
       "description": [
         "Designed and built a Kubernetes platform on Huawei Cloud from scratch with Terraform, with a custom cluster module, separate networks per environment and remote state. Development and staging were live and validated with an example application; production had not started.",
         "Deployed the platform services: Traefik, Vault with External Secrets, GitLab with registry and runners, and Argo CD on a hub cluster that managed development and staging.",
@@ -68,7 +68,7 @@
       "company": "Global IT services provider, automotive client (remote, in parallel)",
       "description": [
         "Wrote, with AI assistance, the AWS infrastructure for an AWX platform in Terraform and Terragrunt: 12 modules, with private EKS, a VPC with no internet egress, RDS PostgreSQL, ECR, KMS, SQS and one IAM role per component.",
-        "Applied the prototype on AWS in December 2026, with AWX running on the cluster, and fixed the failures of the first rollout in EKS access, add-ons and RDS. The production environment was coded but not applied.",
+        "Applied the prototype on AWS in December 2026, with AWX running on the cluster, and fixed failures from the first rollout, in EKS access, add-ons and RDS. The production environment was coded but not applied.",
         "Designed an AI-assisted remediation flow, not deployed yet: monitoring alerts reach an agent on Amazon Bedrock, which proposes allowlisted AWX playbooks and asks for approval on risky actions."
       ]
     },
@@ -85,7 +85,7 @@
     {
       "title": "Backend Developer and Systems Analyst",
       "dates": "2021-06 - 2024-01",
-      "company": "Stefanini Brasil, Banco Central do Brasil, Brasília, Brazil",
+      "company": "Stefanini Brasil, Central Bank of Brazil, Brasília, Brazil",
       "description": [
         "Customized Micro Focus/OpenText Service Manager in JavaScript and RAD and integrated it with other systems through REST APIs.",
         "Automated IT routines with PowerShell and wrote Python integration tests with Selenium and Beautiful Soup.",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "title": "IT Support Assistant",
+      "title": "Assistant IT Support Technician",
       "dates": "2018-02 - 2020-02",
       "company": "UniCathedral University Center, Barra do Garças, Brazil",
       "description": [
@@ -142,7 +142,7 @@
     },
     {
       "name": "larbaco.com",
-      "description": "This website, built with React and Vite: Portuguese and English content from JSON files, a resume with a print version, and hosting on Firebase with a Content Security Policy (CSP). Code: https://github.com/Larbaco/larbaco.com"
+      "description": "This website, built with React and Vite: resume and projects in Portuguese and English from JSON files, a print version of the resume, and hosting on Firebase with a Content Security Policy (CSP). Code: https://github.com/Larbaco/larbaco.com"
     },
     {
       "name": "Resume editor",
@@ -154,7 +154,7 @@
     },
     {
       "name": "MatrizEsparsa",
-      "description": "Data Structures assignment at UFMT, done in a team of two: sparse matrices in C with linked lists (addition, multiplication, insertion, removal and search), a command-line interface and Python scripts that generate the inputs. Code: https://github.com/Larbaco/MatrizEsparsa"
+      "description": "Data Structures II assignment at UFMT, done in a team of two: sparse matrices in C with linked lists (addition, multiplication, insertion, removal and search), a command-line interface and Python scripts that generate the inputs. Code: https://github.com/Larbaco/MatrizEsparsa"
     }
   ],
   "languages": [
