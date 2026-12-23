@@ -4,7 +4,7 @@
       "id": 1,
       "title": "dw3-switch",
       "kind": "Native port / C",
-      "description": "Unofficial native port of Digimon World 3 (PS1) to Nintendo Switch and PC, with no emulator: the C code of the game's public decompilation is compiled for both platforms. With AI agents (Claude Code, Cursor and Codex), I made the Switch platform layer, the Python tooling and the CI that builds, tests and publishes each version. It is in public beta and includes no game files.",
+      "description": "Unofficial native port of Digimon World 3 (PS1) to Nintendo Switch and PC, with no emulator: the C code of the game's public decompilation is compiled for both platforms. With AI agents (Claude Code, Cursor and Codex), I made the Switch platform layer, the Python tooling and the GitHub Actions CI that builds, tests and publishes each version. It is in public beta and includes no game files.",
       "demoUrl": "#",
       "codeUrl": "https://github.com/Larbaco/dw3-switch",
       "delivery": {
@@ -15,7 +15,7 @@
           "Guard: refuses game disc images in the package",
           "Release: publishes the version on GitHub"
         ],
-        "stack": "C · Python · CMake · Docker"
+        "stack": "C · Python · CMake · Docker · GitHub Actions"
       }
     },
     {

@@ -122,19 +122,19 @@ export const APP_CONFIG = {
           workflow: [
             {
               title: "Operational clarity",
-              description: "I start by making systems, responsibilities and failure points easier to understand."
+              description: "I split what belongs to Terraform (what the cloud API creates) from what belongs to GitOps (what the Kubernetes API creates), and moved the in-cluster services to Argo CD."
             },
             {
               title: "Practical automation",
-              description: "I automate repetitive work where it improves reliability, traceability or delivery speed."
+              description: "I developed a Python monitor that reads the ITSM ticket queue, tracks SLAs and alerts the team in its chat."
             },
             {
               title: "Useful documentation",
-              description: "I document procedures in a way that helps teams diagnose, deploy and recover."
+              description: "I drafted, with AI assistance, runbooks for L3 operators on Argo CD drift, rollbacks and pipeline failures. The first ones are already validated or in use."
             },
             {
               title: "Cross-team support",
-              description: "I work across development, infrastructure and operations to keep services running."
+              description: "I assessed and documented the CI/CD standard and the onboarding path for development teams."
             }
           ],
           cta: {
@@ -256,19 +256,19 @@ export const APP_CONFIG = {
           workflow: [
             {
               title: "Clareza operacional",
-              description: "Começo tornando sistemas, responsabilidades e pontos de falha mais fáceis de entender."
+              description: "Separei o que é do Terraform (o que a API da nuvem cria) do que é do GitOps (o que a API do Kubernetes cria) e movi os serviços internos do cluster para o Argo CD."
             },
             {
               title: "Automação pragmática",
-              description: "Automatizo trabalho repetitivo quando isso melhora confiabilidade, rastreabilidade ou velocidade de entrega."
+              description: "Desenvolvi em Python um monitor que lê a fila de chamados do ITSM, acompanha o SLA e avisa a equipe no chat."
             },
             {
               title: "Documentação útil",
-              description: "Documento procedimentos de forma prática para ajudar times a diagnosticar, implantar e recuperar."
+              description: "Redigi, com apoio de IA, runbooks para operadores de nível 3 sobre drift no Argo CD, rollback e falhas de pipeline. Os primeiros já estão validados ou em uso."
             },
             {
               title: "Apoio entre times",
-              description: "Atuo entre desenvolvimento, infraestrutura e operação para manter os serviços funcionando."
+              description: "Avaliei e documentei o padrão de CI/CD e o caminho de entrada das equipes de desenvolvimento."
             }
           ],
           cta: {
