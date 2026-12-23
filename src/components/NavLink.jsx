@@ -1,14 +1,14 @@
 import React, { useContext } from 'react';
-import { Link } from 'react-router-dom';
+import { NavLink as RouterNavLink } from 'react-router-dom';
 import { LanguageContext } from '../App';
 
 const NavLink = ({ to, name, children }) => {
   const { language, translations } = useContext(LanguageContext);
 
   return (
-    <Link to={to} className="nav-link">
+    <RouterNavLink to={to} end className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
       {children || translations[language].menu[name]}
-    </Link>
+    </RouterNavLink>
   );
 };
 

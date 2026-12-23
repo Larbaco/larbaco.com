@@ -1,4 +1,4 @@
-import React, { useState, useEffect, createContext } from "react";
+import React, { useState, useEffect, useRef, createContext } from "react";
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 
 import Footer from "./components/layout/Footer";
@@ -287,10 +287,24 @@ function App() {
     return localStorage.getItem('language') || APP_CONFIG.meta.defaultLanguage;
   });
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuToggleRef = useRef(null);
 
   useEffect(() => {
     document.documentElement.lang = language;
   }, [language]);
+
+  useEffect(() => {
+    if (!menuOpen) return undefined;
+
+    const closeOnEscape = (event) => {
+      if (event.key !== 'Escape') return;
+      setMenuOpen(false);
+      menuToggleRef.current?.focus();
+    };
+
+    document.addEventListener('keydown', closeOnEscape);
+    return () => document.removeEventListener('keydown', closeOnEscape);
+  }, [menuOpen]);
 
   const handleLanguageChange = (lang) => {
     setLanguage(lang);
@@ -316,6 +330,7 @@ function App() {
               </div>
 
               <button
+                ref={menuToggleRef}
                 type="button"
                 className="nav-toggle"
                 aria-expanded={menuOpen}
