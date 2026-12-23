@@ -1,6 +1,5 @@
 import React, { useState, useEffect, createContext } from "react";
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
-import { Helmet } from 'react-helmet';
 
 import Footer from "./components/layout/Footer";
 import Home from "./pages/home";
@@ -10,6 +9,7 @@ import Contact from "./pages/contact";
 import Resume from "./pages/resume";
 import HiddenResume from "./pages/hidden-resume";
 import NavLink from "./components/NavLink";
+import PageMeta from "./components/PageMeta";
 import logo from './assets/images/logo.png';
 import "./global.css";
 import usFlag from "./assets/images/us.png";
@@ -21,14 +21,22 @@ export const LanguageContext = createContext();
 
 export const APP_CONFIG = {
   meta: {
-    titles: {
-      en: "Thiago Cabral",
-      pt: "Thiago Cabral"
-    },
+    siteName: "Thiago Cabral",
     defaultLanguage: "pt"
   },
   translations: {
     en: {
+      meta: {
+        titles: {
+          "/": "Thiago Cabral | DevOps and Platform Engineer",
+          "/projects": "Projects | Thiago Cabral",
+          "/about": "About | Thiago Cabral",
+          "/contact": "Contact | Thiago Cabral",
+          "/resume": "Resume | Thiago Cabral",
+          "/hidden-resume": "Resume - Thiago Oliveira Cabral"
+        },
+        description: "DevOps and platform engineer with about 3 years in DevOps and 8 in IT: Kubernetes, Terraform, AWS, Huawei Cloud, GitOps and CI/CD."
+      },
       menu: {
         home: "HOME",
         projects: "PROJECTS",
@@ -145,6 +153,17 @@ export const APP_CONFIG = {
       }
     },
     pt: {
+      meta: {
+        titles: {
+          "/": "Thiago Cabral | Engenheiro DevOps e de Plataforma",
+          "/projects": "Projetos | Thiago Cabral",
+          "/about": "Sobre | Thiago Cabral",
+          "/contact": "Contato | Thiago Cabral",
+          "/resume": "Currículo | Thiago Cabral",
+          "/hidden-resume": "Currículo - Thiago Oliveira Cabral"
+        },
+        description: "Engenheiro DevOps e de plataforma com cerca de 3 anos em DevOps e 8 em TI: Kubernetes, Terraform, AWS, Huawei Cloud, GitOps e CI/CD."
+      },
       menu: {
         home: "INÍCIO",
         projects: "PROJETOS",
@@ -273,8 +292,6 @@ function App() {
     document.documentElement.lang = language;
   }, [language]);
 
-  document.title = APP_CONFIG.meta.titles[language];
-
   const handleLanguageChange = (lang) => {
     setLanguage(lang);
     localStorage.setItem('language', lang);
@@ -282,23 +299,8 @@ function App() {
 
   return (
     <LanguageContext.Provider value={{ language, translations: APP_CONFIG.translations }}>
-      <Helmet>
-        {/* Default meta tags for entire site */}
-        <title>{APP_CONFIG.meta.titles[language]}</title>
-        <meta name="description" content="Thiago Cabral - Backend Developer and DevOps Analyst" />
-
-        {/* Open Graph */}
-        <meta property="og:site_name" content="Thiago Cabral Portfolio" />
-        <meta property="og:type" content="website" />
-        <meta property="og:image" content={`${import.meta.env.BASE_URL}images/logo512.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content={`${import.meta.env.BASE_URL}images/logo512.png`} />
-      </Helmet>
       <Router>
+        <PageMeta />
         <Routes>
           <Route path="/hidden-resume" element={<HiddenResume />} />
           <Route path="/*" element={
@@ -309,7 +311,7 @@ function App() {
               <div className="navbar-brand">
                 <Link to="/">
                   <div className="status-dot"></div>
-                  <img src={logo} alt={APP_CONFIG.meta.titles[language]} style={{ height: '30px', width: 'auto' }} />
+                  <img src={logo} alt={APP_CONFIG.meta.siteName} style={{ height: '30px', width: 'auto' }} />
                 </Link>
               </div>
 
