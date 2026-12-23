@@ -137,6 +137,10 @@
   ],
   "projects": [
     {
+      "name": "dw3-switch",
+      "description": "Port nativo e não oficial de Digimon World 3 (PS1) para Nintendo Switch e PC, sem emulador: o código C da decompilação pública do jogo é compilado para as duas plataformas. Com agentes de IA (Claude Code, Cursor e Codex), fiz a camada de plataforma do Switch, as ferramentas em Python e a CI que compila, testa e publica cada versão. Está em beta público e não inclui arquivos do jogo. Código: https://github.com/Larbaco/dw3-switch"
+    },
+    {
       "name": "larbaco.com",
       "description": "Este site, feito em React e Vite: conteúdo em português e inglês a partir de arquivos JSON, currículo com versão para impressão e publicação no Firebase Hosting com política de segurança de conteúdo (CSP). Código: https://github.com/Larbaco/larbaco.com"
     },
