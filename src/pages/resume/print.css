@@ -7,7 +7,6 @@
 
   /* Hide non-resume page elements */
   .topSide,
-  .hero-cont,
   .footer-div {
     display: none !important;
   }
