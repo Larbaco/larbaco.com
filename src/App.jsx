@@ -57,7 +57,7 @@ export const APP_CONFIG = {
           quote: "Life is fluid and fleeting, we must do our best in everything we do.",
           name: "Thiago Cabral",
           role: "DevOps and Platform Engineer",
-          summary: "About 3 years in DevOps and 8 in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD, operated workloads on AWS EKS and built CI/CD pipelines for federal agencies.",
+          summary: "About 3 years in DevOps and 8 in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD (development and staging), operated production workloads on AWS EKS and built CI/CD pipelines for federal agencies.",
           ctas: [
             { label: "Resume", href: "/resume", variant: "primary" },
             { label: "Projects", href: "/projects", variant: "secondary" },
@@ -82,7 +82,7 @@ export const APP_CONFIG = {
           title: "DevOps and Platform Engineer",
           intro: "About 3 years in DevOps and 8 in IT, mostly in the public sector. In 2026 the focus became platform engineering: Kubernetes, Terraform and GitOps.",
           details: [
-            "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, the AWS infrastructure for an AWX platform and applied its prototype.",
+            "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS, including production, with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, the AWS infrastructure for an AWX platform and applied its prototype.",
             "Before that, I built Azure DevOps pipelines with deployment to OpenShift at the National Mining Agency and customized the IT service management system of the Central Bank of Brazil in JavaScript, with integrations through REST APIs."
           ],
           stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],
@@ -184,7 +184,7 @@ export const APP_CONFIG = {
           quote: "A vida é fluida e passageira, devemos dar o nosso melhor em tudo que fazemos.",
           name: "Thiago Cabral",
           role: "Engenheiro DevOps e de Plataforma",
-          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD, operei cargas no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
+          summary: "Cerca de 3 anos em DevOps e 8 em TI. Construí uma plataforma Kubernetes na Huawei Cloud com Terraform e Argo CD (desenvolvimento e homologação), operei cargas em produção no AWS EKS e criei pipelines de CI/CD em órgãos federais.",
           ctas: [
             { label: "Currículo", href: "/resume", variant: "primary" },
             { label: "Projetos", href: "/projects", variant: "secondary" },
@@ -209,7 +209,7 @@ export const APP_CONFIG = {
           title: "Engenheiro DevOps e de Plataforma",
           intro: "Cerca de 3 anos em DevOps e 8 em TI, a maior parte no setor público. Em 2026 o foco passou a ser engenharia de plataforma: Kubernetes, Terraform e GitOps.",
           details: [
-            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas no AWS EKS com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX e apliquei o protótipo.",
+            "No Ministério do Trabalho e Emprego, projetei e construí com Terraform uma plataforma Kubernetes na Huawei Cloud, com desenvolvimento e homologação no ar, e operei cargas no AWS EKS, inclusive em produção, com Argo CD. Em paralelo, como Engenheiro de Plataforma em um provedor global de serviços de TI, escrevi, com apoio de IA, a infraestrutura AWS de uma plataforma AWX e apliquei o protótipo.",
             "Antes, construí pipelines no Azure DevOps com deploy em OpenShift na Agência Nacional de Mineração e customizei o sistema de gestão de serviços de TI do Banco Central do Brasil em JavaScript, com integrações por APIs REST."
           ],
           stack: ["Kubernetes", "Terraform", "AWS · Huawei Cloud", "Argo CD · GitLab CI", "HashiCorp Vault", "Prometheus · Grafana", "Linux"],

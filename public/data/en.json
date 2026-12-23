@@ -10,7 +10,7 @@
       "linkedin": "https://www.linkedin.com/in/thiagoocabral/"
     }
   },
-  "professional_summary": "DevOps and platform engineer with about 3 years in DevOps and 8 years in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD, operated workloads on AWS EKS and applied the prototype of an AWX platform on AWS with Terraform and Terragrunt. I built CI/CD pipelines in GitLab CI and Azure DevOps, set up observability with Prometheus, Grafana and Loki, and supported critical Linux applications under ITIL processes. I worked on projects for the Central Bank of Brazil, the National Mining Agency (ANM) and the Ministry of Labor and Employment (MTE).",
+  "professional_summary": "DevOps and platform engineer with about 3 years in DevOps and 8 years in IT. I built a Kubernetes platform on Huawei Cloud with Terraform and Argo CD, operated workloads on AWS EKS, including production, and applied the prototype of an AWX platform on AWS with Terraform and Terragrunt. I built CI/CD pipelines in GitLab CI and Azure DevOps, set up observability with Prometheus, Grafana and Loki, and supported critical Linux applications under ITIL processes. I worked on projects for the Central Bank of Brazil, the National Mining Agency (ANM) and the Ministry of Labor and Employment (MTE).",
   "technical_skills": [
     {
       "name": "Kubernetes",
@@ -57,7 +57,8 @@
       "description": [
         "Designed and built a Kubernetes platform on Huawei Cloud from scratch with Terraform, with a custom cluster module, separate networks per environment and remote state. Development and staging were live and validated with an example application; production had not started.",
         "Deployed the platform services: Traefik, Vault with External Secrets, GitLab with registry and runners, and Argo CD on a hub cluster that managed development and staging.",
-        "Operated workloads on AWS EKS with Argo CD, promoting Helm values per environment, and built GitLab CI pipelines that pushed images to Amazon ECR.",
+        "Operated workloads on AWS EKS (development, staging and production) with Argo CD, promoting Helm values per environment, and built GitLab CI pipelines that pushed images to Amazon ECR.",
+        "Delivered services through GitOps on on-premises RKE2 clusters and supported moving one application from EKS to RKE2, in staging.",
         "Set up observability for the new platform with Prometheus, Grafana, Loki and fluent-bit, and worked on Zabbix operations, with severity-based alerts.",
         "Configured NGINX as a reverse proxy for multiple applications and supported critical applications on Linux, with log analysis, troubleshooting and L2/L3 incident handling."
       ]
