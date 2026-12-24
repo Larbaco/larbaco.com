@@ -30,7 +30,7 @@ export const APP_CONFIG = {
     en: {
       meta: {
         titles: {
-          "/": "Thiago Cabral | DevOps and Platform Engineer",
+          "/": "Thiago Cabral | DevOps & Platform Engineer",
           "/projects": "Projects | Thiago Cabral",
           "/about": "About | Thiago Cabral",
           "/contact": "Contact | Thiago Cabral",
@@ -65,7 +65,7 @@ export const APP_CONFIG = {
         home: {
           quote: "Life is fluid and fleeting, we must do our best in everything we do.",
           name: "Thiago Cabral",
-          role: "DevOps and Platform Engineer",
+          role: "DevOps & Platform Engineer",
           summary: "About 3 years in DevOps and 8 in IT. I built a Kubernetes platform on Huawei Cloud (development and staging) with Terraform and Argo CD, operated production workloads on AWS EKS and built CI/CD pipelines for federal agencies.",
           ctas: [
             { label: "Resume", href: "/resume", variant: "primary" },
@@ -88,7 +88,7 @@ export const APP_CONFIG = {
           ]
         },
         about: {
-          title: "DevOps and Platform Engineer",
+          title: "DevOps & Platform Engineer",
           intro: "About 3 years in DevOps and 8 in IT, mostly in the public sector. In 2026 my focus shifted to platform engineering: Kubernetes, Terraform and GitOps.",
           details: [
             "At the Ministry of Labor and Employment, I designed and built a Kubernetes platform on Huawei Cloud with Terraform, with development and staging live, and operated workloads on AWS EKS, including production, with Argo CD. In parallel, as a Platform Engineer at a global IT services provider, I wrote, with AI assistance, the AWS infrastructure for an AWX platform and applied its prototype.",

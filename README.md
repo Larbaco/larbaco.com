@@ -46,5 +46,5 @@ All rights reserved. This is a personal project — not open for contributions.
 
 ---
 
-**Thiago Cabral** — DevOps and Platform Engineer
+**Thiago Cabral** — DevOps & Platform Engineer
 [LinkedIn](https://www.linkedin.com/in/thiagoocabral/) · [GitHub](https://github.com/Larbaco)
